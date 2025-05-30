@@ -15,17 +15,27 @@ const Footer = () => {
   return (
     <footer className="bg-primary text-white py-8">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        {/* Logo Section */}
+        <div className="text-center mb-8">
+          <img 
+            src="/src/assets/images/logo.png" 
+            alt="Dr. Varna's Skin, Hair & Laser Clinic Logo"
+            className="h-16 w-auto mx-auto mb-4"
+            loading="lazy"
+          />
+        </div>
+
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
           {/* Clinic Info */}
           <div>
             <h3 className="text-xl font-bold mb-4">Dr. Varna's Skin, Hair & Laser Clinic</h3>
-            <p className="text-blue-100 mb-4">
+            <p className="text-green-100 mb-4">
               Expert Dermatology and Aesthetic Gynecology Care
             </p>
-            <div className="space-y-2 text-blue-100">
+            <div className="space-y-2 text-green-100">
               <p>Phone: +91 1234567890</p>
               <p>Email: contact@drvarnaclinic.com</p>
-              <p>Address: 123 Skin Care Road, Mumbai, India</p>
+              <p>Address: 1st floor, above CumexDiagnostics, Palakottalu, Gayatrisestates, Kurnool - 518002</p>
             </div>
           </div>
 
@@ -37,7 +47,7 @@ const Footer = () => {
                 <Link
                   key={item.name}
                   to={item.path}
-                  className="text-blue-100 hover:text-accent transition-colors duration-300"
+                  className="text-green-100 hover:text-accent transition-colors duration-300"
                 >
                   {item.name}
                 </Link>
@@ -48,7 +58,7 @@ const Footer = () => {
           {/* Hours */}
           <div>
             <h3 className="text-lg font-semibold mb-4">Clinic Hours</h3>
-            <div className="space-y-2 text-blue-100">
+            <div className="space-y-2 text-green-100">
               <p>Monday - Friday: 9:00 AM - 6:00 PM</p>
               <p>Saturday: 9:00 AM - 4:00 PM</p>
               <p>Sunday: Closed</p>
@@ -56,7 +66,7 @@ const Footer = () => {
           </div>
         </div>
 
-        <div className="border-t border-blue-300 mt-8 pt-6 text-center text-blue-100">
+        <div className="border-t border-green-300 mt-8 pt-6 text-center text-green-100">
           <p>&copy; 2024 Dr. Varna's Skin, Hair & Laser Clinic. All rights reserved.</p>
         </div>
       </div>

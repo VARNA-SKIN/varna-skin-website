@@ -20,12 +20,17 @@ const Navbar = () => {
   const isActive = (path: string) => location.pathname === path;
 
   return (
-    <nav className="fixed top-0 left-0 right-0 bg-white shadow-md z-50">
+    <nav className="fixed top-0 left-0 right-0 bg-secondary shadow-md z-50">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-16">
           {/* Logo */}
-          <Link to="/" className="text-xl font-bold text-primary">
-            Dr. Varna's Skin, Hair & Laser Clinic
+          <Link to="/" className="flex items-center">
+            <img 
+              src="/src/assets/images/logo.png" 
+              alt="Dr. Varna's Skin, Hair & Laser Clinic Logo"
+              className="h-12 w-auto"
+              loading="eager"
+            />
           </Link>
 
           {/* Desktop Navigation */}
@@ -37,7 +42,7 @@ const Navbar = () => {
                 className={`relative px-3 py-2 text-sm font-medium transition-colors duration-300 ${
                   isActive(item.path)
                     ? "text-accent"
-                    : "text-gray-700 hover:text-accent"
+                    : "text-primary hover:text-accent"
                 } after:absolute after:bottom-0 after:left-0 after:h-0.5 after:w-full after:bg-accent after:scale-x-0 after:transition-transform after:duration-300 hover:after:scale-x-100 ${
                   isActive(item.path) ? "after:scale-x-100" : ""
                 }`}
@@ -51,7 +56,7 @@ const Navbar = () => {
           <div className="md:hidden">
             <button
               onClick={() => setIsMenuOpen(!isMenuOpen)}
-              className="text-gray-700 hover:text-accent transition-colors duration-300"
+              className="text-primary hover:text-accent transition-colors duration-300"
             >
               {isMenuOpen ? <X size={24} /> : <Menu size={24} />}
             </button>
@@ -61,7 +66,7 @@ const Navbar = () => {
         {/* Mobile Navigation */}
         {isMenuOpen && (
           <div className="md:hidden">
-            <div className="px-2 pt-2 pb-3 space-y-1 bg-white border-t border-gray-200">
+            <div className="px-2 pt-2 pb-3 space-y-1 bg-secondary border-t border-gray-200">
               {navItems.map((item) => (
                 <Link
                   key={item.name}
@@ -69,8 +74,8 @@ const Navbar = () => {
                   onClick={() => setIsMenuOpen(false)}
                   className={`block px-3 py-2 text-base font-medium transition-colors duration-300 ${
                     isActive(item.path)
-                      ? "text-accent bg-secondary"
-                      : "text-gray-700 hover:text-accent hover:bg-secondary"
+                      ? "text-accent bg-primary/10"
+                      : "text-primary hover:text-accent hover:bg-primary/5"
                   }`}
                 >
                   {item.name}

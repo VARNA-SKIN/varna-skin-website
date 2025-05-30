@@ -30,19 +30,19 @@ const Contact = () => {
   };
 
   return (
-    <div className="pt-16">
+    <main className="pt-16">
       {/* Header */}
-      <section className="bg-hero-gradient py-16 px-4 sm:px-6 lg:px-8">
+      <header className="bg-hero-gradient py-16 px-4 sm:px-6 lg:px-8">
         <div className="max-w-7xl mx-auto text-center">
           <h1 className="text-4xl md:text-5xl font-bold text-primary mb-4">Contact Us</h1>
           <p className="text-lg text-gray-700">
             Get in touch with our team for any questions or appointments
           </p>
         </div>
-      </section>
+      </header>
 
       {/* Contact Content */}
-      <section className="py-16 px-4 sm:px-6 lg:px-8 bg-white">
+      <section className="py-16 px-4 sm:px-6 lg:px-8 bg-secondary">
         <div className="max-w-7xl mx-auto">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
             {/* Contact Info */}
@@ -50,7 +50,7 @@ const Contact = () => {
               <h2 className="text-3xl font-bold text-primary mb-8">Get in Touch</h2>
               
               <div className="space-y-6">
-                <Card>
+                <Card className="bg-white">
                   <CardHeader>
                     <CardTitle className="text-xl text-primary flex items-center">
                       📞 Phone
@@ -62,7 +62,7 @@ const Contact = () => {
                   </CardContent>
                 </Card>
 
-                <Card>
+                <Card className="bg-white">
                   <CardHeader>
                     <CardTitle className="text-xl text-primary flex items-center">
                       ✉️ Email
@@ -74,15 +74,16 @@ const Contact = () => {
                   </CardContent>
                 </Card>
 
-                <Card>
+                <Card className="bg-white">
                   <CardHeader>
                     <CardTitle className="text-xl text-primary flex items-center">
                       📍 Address
                     </CardTitle>
                   </CardHeader>
                   <CardContent>
-                    <p className="text-gray-700">123 Skin Care Road</p>
-                    <p className="text-gray-700">Mumbai, India</p>
+                    <p className="text-gray-700">1st floor, above CumexDiagnostics</p>
+                    <p className="text-gray-700">Palakottalu, Gayatrisestates</p>
+                    <p className="text-gray-700">Kurnool - 518002</p>
                     <p className="text-sm text-gray-500">Convenient parking available</p>
                   </CardContent>
                 </Card>
@@ -90,7 +91,7 @@ const Contact = () => {
 
               {/* Map Placeholder */}
               <div className="mt-8">
-                <div className="w-full h-64 bg-gradient-to-br from-blue-100 to-blue-200 rounded-lg flex items-center justify-center">
+                <div className="w-full h-64 bg-gradient-to-br from-primary/10 to-accent/10 rounded-lg flex items-center justify-center">
                   <div className="text-center text-primary">
                     <div className="text-4xl mb-2">🗺️</div>
                     <p className="text-lg font-semibold">Map Placeholder</p>
@@ -102,7 +103,7 @@ const Contact = () => {
 
             {/* Contact Form */}
             <div>
-              <Card>
+              <Card className="bg-white">
                 <CardHeader>
                   <CardTitle className="text-2xl text-primary">Send us a Message</CardTitle>
                 </CardHeader>
@@ -178,7 +179,7 @@ const Contact = () => {
           </div>
         </div>
       </section>
-    </div>
+    </main>
   );
 };
 
