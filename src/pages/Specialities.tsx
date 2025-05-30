@@ -7,107 +7,133 @@ const Specialities = () => {
   const treatments = [
     {
       name: "Acne & Acne Scars Treatment",
-      description: "Transform your skin with advanced treatments to reduce acne and scars."
+      description: "Transform your skin with advanced treatments to reduce acne and scars.",
+      path: "/treatments/acne-scars"
     },
     {
       name: "Pigmentation Treatment",
-      description: "Fade dark spots and achieve an even skin tone with our specialized therapies."
+      description: "Fade dark spots and achieve an even skin tone with our specialized therapies.",
+      path: "/treatments/pigmentation"
     },
     {
       name: "Skin Whitening",
-      description: "Brighten your complexion safely with our effective whitening treatments."
+      description: "Brighten your complexion safely with our effective whitening treatments.",
+      path: "/treatments/skin-whitening"
     },
     {
       name: "Chemical Peel Treatment",
-      description: "Revitalize your skin with peels that reduce fine lines and pigmentation."
+      description: "Revitalize your skin with peels that reduce fine lines and pigmentation.",
+      path: "/treatments/chemical-peel"
     },
     {
       name: "Hydradermabrasion Treatment",
-      description: "Deeply hydrate and exfoliate for smooth, radiant skin."
+      description: "Deeply hydrate and exfoliate for smooth, radiant skin.",
+      path: "/treatments/hydradermabrasion"
     },
     {
       name: "Skin Rejuvenation",
-      description: "Restore youthful skin with laser, microneedling, and PRP therapies."
+      description: "Restore youthful skin with laser, microneedling, and PRP therapies.",
+      path: "/treatments/skin-rejuvenation"
     },
     {
       name: "Stretch Marks",
-      description: "Minimize stretch marks with targeted laser and microneedling treatments."
+      description: "Minimize stretch marks with targeted laser and microneedling treatments.",
+      path: "/treatments/stretch-marks"
     },
     {
       name: "Carbon Toning",
-      description: "Brighten and refine your skin with this laser-based treatment."
+      description: "Brighten and refine your skin with this laser-based treatment.",
+      path: "/treatments/carbon-toning"
     },
     {
       name: "Laser Hair Removal",
-      description: "Achieve long-lasting smoothness with safe laser hair removal."
+      description: "Achieve long-lasting smoothness with safe laser hair removal.",
+      path: "/treatments/laser-hair-removal"
     },
     {
       name: "Laser Tattoo Removal",
-      description: "Erase unwanted tattoos with advanced laser technology."
+      description: "Erase unwanted tattoos with advanced laser technology.",
+      path: "/treatments/laser-tattoo-removal"
     },
     {
       name: "Wrinkles Treatment",
-      description: "Smooth wrinkles with Botox, fillers, and laser therapies."
+      description: "Smooth wrinkles with Botox, fillers, and laser therapies.",
+      path: "/treatments/wrinkles"
     },
     {
       name: "Growth Factor Concentrate Therapy",
-      description: "Boost skin repair with this cutting-edge therapy."
+      description: "Boost skin repair with this cutting-edge therapy.",
+      path: "/treatments/gfc-therapy"
     },
     {
       name: "Corn/Wart/Skin Tag Removal by RF",
-      description: "Remove skin imperfections safely with radiofrequency."
+      description: "Remove skin imperfections safely with radiofrequency.",
+      path: "/treatments/rf-removal"
     },
     {
       name: "PRP for Face and Hair",
-      description: "Rejuvenate your face and stimulate hair growth with PRP."
+      description: "Rejuvenate your face and stimulate hair growth with PRP.",
+      path: "/treatments/prp"
     },
     {
       name: "Permanent Eyebrows",
-      description: "Define your brows with microblading or micropigmentation."
+      description: "Define your brows with microblading or micropigmentation.",
+      path: "/treatments/permanent-eyebrows"
     },
     {
       name: "Laser Toning (Carbon Toning/Hollywood Facial)",
-      description: "Achieve a flawless complexion with laser toning."
+      description: "Achieve a flawless complexion with laser toning.",
+      path: "/treatments/laser-toning"
     },
     {
       name: "Nail Surgery",
-      description: "Address nail concerns with expert surgical care."
+      description: "Address nail concerns with expert surgical care.",
+      path: "/treatments/nail-surgery"
     },
     {
       name: "Earlobe Repair",
-      description: "Restore torn earlobes with a quick, minimally invasive procedure."
+      description: "Restore torn earlobes with a quick, minimally invasive procedure.",
+      path: "/treatments/earlobe-repair"
     },
     {
       name: "Antiaging Treatments",
-      description: "Combat aging with fillers, lasers, and more."
+      description: "Combat aging with fillers, lasers, and more.",
+      path: "/treatments/antiaging"
     },
     {
       name: "Hair Transplantation",
-      description: "Regain fuller hair with advanced transplantation techniques."
+      description: "Regain fuller hair with advanced transplantation techniques.",
+      path: "/treatments/hair-transplantation"
     },
     {
       name: "Scalp Micropigmentation",
-      description: "Create the look of thicker hair with this non-surgical solution."
+      description: "Create the look of thicker hair with this non-surgical solution.",
+      path: "/treatments/scalp-micropigmentation"
     },
     {
       name: "Vitiligo Surgeries",
-      description: "Restore skin pigmentation with specialized surgeries."
+      description: "Restore skin pigmentation with specialized surgeries.",
+      path: "/treatments/vitiligo-surgeries"
     },
     {
       name: "MNRF Treatment",
-      description: "Enhance skin texture with Microneedling Radiofrequency."
+      description: "Enhance skin texture with Microneedling Radiofrequency.",
+      path: "/treatments/mnrf"
     },
     {
       name: "Aesthetic Gynecology",
-      description: "Enhance intimate wellness with personalized treatments."
+      description: "Enhance intimate wellness with personalized treatments.",
+      path: "/treatments/aesthetic-gynecology"
     },
     {
       name: "Vaginal Rejuvenation",
-      description: "Improve tone and comfort with laser and RF therapies."
+      description: "Improve tone and comfort with laser and RF therapies.",
+      path: "/treatments/vaginal-rejuvenation"
     },
     {
       name: "Feminine Wellness",
-      description: "Support your feminine health with holistic treatments."
+      description: "Support your feminine health with holistic treatments.",
+      path: "/treatments/feminine-wellness"
     }
   ];
 
@@ -134,7 +160,7 @@ const Specialities = () => {
                 </CardHeader>
                 <CardContent>
                   <p className="text-gray-600 mb-4">{treatment.description}</p>
-                  <Link to="/book-appointment">
+                  <Link to={treatment.path}>
                     <Button 
                       variant="outline" 
                       className="w-full hover:bg-primary hover:text-white"
