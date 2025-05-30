@@ -42,7 +42,7 @@ const Contact = () => {
       </header>
 
       {/* Contact Content */}
-      <section className="py-16 px-4 sm:px-6 lg:px-8 bg-secondary">
+      <section className="py-16 px-4 sm:px-6 lg:px-8 bg-white">
         <div className="max-w-7xl mx-auto">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
             {/* Contact Info */}
@@ -50,7 +50,7 @@ const Contact = () => {
               <h2 className="text-3xl font-bold text-primary mb-8">Get in Touch</h2>
               
               <div className="space-y-6">
-                <Card className="bg-white">
+                <Card className="bg-white border border-gray-200">
                   <CardHeader>
                     <CardTitle className="text-xl text-primary flex items-center">
                       📞 Phone
@@ -62,7 +62,7 @@ const Contact = () => {
                   </CardContent>
                 </Card>
 
-                <Card className="bg-white">
+                <Card className="bg-white border border-gray-200">
                   <CardHeader>
                     <CardTitle className="text-xl text-primary flex items-center">
                       ✉️ Email
@@ -74,7 +74,7 @@ const Contact = () => {
                   </CardContent>
                 </Card>
 
-                <Card className="bg-white">
+                <Card className="bg-white border border-gray-200">
                   <CardHeader>
                     <CardTitle className="text-xl text-primary flex items-center">
                       📍 Address
@@ -89,21 +89,27 @@ const Contact = () => {
                 </Card>
               </div>
 
-              {/* Map Placeholder */}
+              {/* Google Maps Embed */}
               <div className="mt-8">
-                <div className="w-full h-64 bg-gradient-to-br from-primary/10 to-accent/10 rounded-lg flex items-center justify-center">
-                  <div className="text-center text-primary">
-                    <div className="text-4xl mb-2">🗺️</div>
-                    <p className="text-lg font-semibold">Map Placeholder</p>
-                    <p className="text-sm">Interactive map will be displayed here</p>
-                  </div>
+                <div className="rounded-lg shadow-md overflow-hidden">
+                  <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3838.8321981927115!2d78.0361622748984!3d15.812799584830117!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bb5dd172f5a3683%3A0x9b252e944f0be54f!2sCumex%20Diagnostics!5e0!3m2!1sen!2sin!4v1748624266761!5m2!1sen!2sin"
+                    width="100%"
+                    height="400"
+                    style={{ border: 0 }}
+                    allowFullScreen
+                    loading="lazy"
+                    referrerPolicy="no-referrer-when-downgrade"
+                    title="Dr. Varna's Skin, Hair & Laser Clinic Location in Kurnool"
+                    className="w-full md:h-[400px] h-[300px]"
+                  />
                 </div>
               </div>
             </div>
 
             {/* Contact Form */}
             <div>
-              <Card className="bg-white">
+              <Card className="bg-white border border-gray-200">
                 <CardHeader>
                   <CardTitle className="text-2xl text-primary">Send us a Message</CardTitle>
                 </CardHeader>

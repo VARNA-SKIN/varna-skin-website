@@ -2,6 +2,7 @@
 import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
+import CenterOfExcellence from "@/components/CenterOfExcellence";
 
 const Home = () => {
   return (
@@ -27,7 +28,7 @@ const Home = () => {
       </section>
 
       {/* Specialists Section */}
-      <section className="py-16 px-4 sm:px-6 lg:px-8 bg-secondary">
+      <section className="py-16 px-4 sm:px-6 lg:px-8 bg-gray-50">
         <div className="max-w-7xl mx-auto">
           <h2 className="text-3xl md:text-4xl font-bold text-center text-primary mb-12">
             Meet Our Specialists
@@ -82,8 +83,11 @@ const Home = () => {
         </div>
       </section>
 
+      {/* Center of Excellence Section */}
+      <CenterOfExcellence />
+
       {/* Services Overview */}
-      <section className="py-16 px-4 sm:px-6 lg:px-8 bg-white">
+      <section className="py-16 px-4 sm:px-6 lg:px-8 bg-gray-50">
         <div className="max-w-7xl mx-auto text-center">
           <h2 className="text-3xl md:text-4xl font-bold text-primary mb-6">
             Comprehensive Care Solutions

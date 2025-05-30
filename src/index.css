@@ -14,24 +14,24 @@
     --popover: 0 0% 100%;
     --popover-foreground: 222.2 84% 4.9%;
 
-    --primary: 139 71% 33%; /* #2E7D32 - Serene Green */
+    --primary: 217 91% 33%; /* #1E3A8A - Soft Blue */
     --primary-foreground: 210 40% 98%;
 
-    --secondary: 60 29% 92%; /* #F5F5DC - Ivory */
-    --secondary-foreground: 139 71% 33%;
+    --secondary: 0 0% 100%; /* #FFFFFF - White */
+    --secondary-foreground: 217 91% 33%;
 
-    --muted: 60 29% 92%; /* #F5F5DC - Ivory */
+    --muted: 0 0% 100%; /* #FFFFFF - White */
     --muted-foreground: 215.4 16.3% 46.9%;
 
-    --accent: 14 23% 70%; /* #D4A5A5 - Rose Gold */
-    --accent-foreground: 139 71% 33%;
+    --accent: 45 100% 42%; /* #D4AF37 - Subtle Gold */
+    --accent-foreground: 217 91% 33%;
 
     --destructive: 0 84.2% 60.2%;
     --destructive-foreground: 210 40% 98%;
 
     --border: 214.3 31.8% 91.4%;
     --input: 214.3 31.8% 91.4%;
-    --ring: 139 71% 33%;
+    --ring: 217 91% 33%;
 
     --radius: 0.5rem;
 
@@ -55,7 +55,7 @@
     --popover: 222.2 84% 4.9%;
     --popover-foreground: 210 40% 98%;
 
-    --primary: 139 71% 33%; /* #2E7D32 - Serene Green */
+    --primary: 217 91% 33%; /* #1E3A8A - Soft Blue */
     --primary-foreground: 222.2 47.4% 11.2%;
 
     --secondary: 217.2 32.6% 17.5%;
@@ -64,7 +64,7 @@
     --muted: 217.2 32.6% 17.5%;
     --muted-foreground: 215 20.2% 65.1%;
 
-    --accent: 14 23% 70%; /* #D4A5A5 - Rose Gold */
+    --accent: 45 100% 42%; /* #D4AF37 - Subtle Gold */
     --accent-foreground: 210 40% 98%;
 
     --destructive: 0 62.8% 30.6%;
@@ -90,6 +90,6 @@
   }
 
   body {
-    @apply bg-secondary text-foreground;
+    @apply bg-white text-gray-700;
   }
 }

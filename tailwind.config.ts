@@ -29,19 +29,19 @@ export default {
 				background: 'hsl(var(--background))',
 				foreground: 'hsl(var(--foreground))',
 				primary: {
-					DEFAULT: '#2E7D32', // Serene Green
+					DEFAULT: '#1E3A8A', // Soft Blue
 					foreground: '#ffffff'
 				},
 				secondary: {
-					DEFAULT: '#F5F5DC', // Ivory
-					foreground: '#2E7D32'
+					DEFAULT: '#FFFFFF', // White
+					foreground: '#1E3A8A'
 				},
 				accent: {
-					DEFAULT: '#D4A5A5', // Rose Gold
-					foreground: '#2E7D32'
+					DEFAULT: '#D4AF37', // Subtle Gold
+					foreground: '#1E3A8A'
 				},
 				muted: {
-					DEFAULT: '#F5F5DC',
+					DEFAULT: '#FFFFFF',
 					foreground: '#4B5563'
 				},
 				destructive: {
@@ -68,7 +68,7 @@ export default {
 				}
 			},
 			backgroundImage: {
-				'hero-gradient': 'linear-gradient(135deg, #F5F5DC 0%, #F8F8DC 50%, #F0F0C0 100%)',
+				'hero-gradient': 'linear-gradient(135deg, #FFFFFF 0%, #F8F9FA 50%, #F1F3F4 100%)',
 			},
 			borderRadius: {
 				lg: 'var(--radius)',
