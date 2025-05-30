@@ -13,14 +13,14 @@ const Home = () => {
           <h1 className="text-4xl md:text-6xl font-bold text-primary mb-6 animate-fade-in">
             Welcome to Dr. Varna's Skin, Hair & Laser Clinic
           </h1>
-          <p className="text-xl md:text-2xl text-gray-700 mb-4 animate-fade-in">
-            Your Path to Radiant Beauty
+          <p className="text-xl md:text-2xl text-accent mb-4 animate-fade-in font-semibold">
+            Top Rated Skin, Hair, Laser & Aesthetic Gynecology Clinic
           </p>
-          <p className="text-lg text-gray-600 mb-8 animate-fade-in">
+          <p className="text-lg text-gray-text mb-8 animate-fade-in">
             Expert Dermatology and Aesthetic Gynecology Care
           </p>
           <Link to="/book-appointment">
-            <Button className="bg-accent hover:bg-accent/90 text-primary font-semibold px-8 py-3 text-lg animate-fade-in">
+            <Button className="bg-primary hover:brightness-90 text-white font-semibold px-8 py-3 text-lg animate-fade-in transition-all duration-300 hover:scale-105">
               Book Appointment
             </Button>
           </Link>
@@ -30,7 +30,7 @@ const Home = () => {
       {/* Specialists Section */}
       <section className="py-16 px-4 sm:px-6 lg:px-8 bg-gray-50">
         <div className="max-w-7xl mx-auto">
-          <h2 className="text-3xl md:text-4xl font-bold text-center text-primary mb-12">
+          <h2 className="text-3xl md:text-4xl font-bold text-center text-black-text mb-12">
             Meet Our Specialists
           </h2>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
@@ -42,15 +42,15 @@ const Home = () => {
                   className="w-32 h-32 rounded-full mx-auto mb-6 shadow-lg object-cover"
                   loading="lazy"
                 />
-                <h3 className="text-2xl font-bold text-primary mb-2">Dr. Varna</h3>
+                <h3 className="text-2xl font-bold text-black-text mb-2">Dr. Varna</h3>
                 <p className="text-accent font-semibold mb-4">
                   Dermatologist – Specializing in Skin, Hair & Laser Treatments
                 </p>
-                <p className="text-gray-600 mb-6">
+                <p className="text-gray-text mb-6">
                   With years of expertise, Dr. Varna offers advanced treatments for all skin and hair concerns.
                 </p>
                 <Link to="/about">
-                  <Button variant="outline" className="hover:bg-primary hover:text-white border-primary text-primary">
+                  <Button variant="outline" className="hover:bg-primary hover:text-white border-primary text-primary transition-all duration-300">
                     Learn More
                   </Button>
                 </Link>
@@ -65,15 +65,15 @@ const Home = () => {
                   className="w-32 h-32 rounded-full mx-auto mb-6 shadow-lg object-cover"
                   loading="lazy"
                 />
-                <h3 className="text-2xl font-bold text-primary mb-2">Dr. Anusha</h3>
+                <h3 className="text-2xl font-bold text-black-text mb-2">Dr. Anusha</h3>
                 <p className="text-accent font-semibold mb-4">
                   Aesthetic Gynecologist – Specializing in Feminine Wellness
                 </p>
-                <p className="text-gray-600 mb-6">
+                <p className="text-gray-text mb-6">
                   Dr. Anusha provides compassionate care for intimate wellness and rejuvenation.
                 </p>
                 <Link to="/about">
-                  <Button variant="outline" className="hover:bg-primary hover:text-white border-primary text-primary">
+                  <Button variant="outline" className="hover:bg-primary hover:text-white border-primary text-primary transition-all duration-300">
                     Learn More
                   </Button>
                 </Link>
@@ -89,16 +89,16 @@ const Home = () => {
       {/* Services Overview */}
       <section className="py-16 px-4 sm:px-6 lg:px-8 bg-gray-50">
         <div className="max-w-7xl mx-auto text-center">
-          <h2 className="text-3xl md:text-4xl font-bold text-primary mb-6">
+          <h2 className="text-3xl md:text-4xl font-bold text-black-text mb-6">
             Comprehensive Care Solutions
           </h2>
-          <p className="text-lg text-gray-700 mb-8 max-w-3xl mx-auto">
+          <p className="text-lg text-gray-text mb-8 max-w-3xl mx-auto">
             From acne treatment to aesthetic gynecology, we offer a wide range of advanced solutions 
             tailored to your needs. Our state-of-the-art facility and experienced team ensure you 
             receive the highest quality care.
           </p>
           <Link to="/specialities">
-            <Button className="bg-primary hover:bg-primary/90 text-white font-semibold px-8 py-3 text-lg">
+            <Button className="bg-primary hover:brightness-90 text-white font-semibold px-8 py-3 text-lg transition-all duration-300 hover:scale-105">
               View All Specialities
             </Button>
           </Link>

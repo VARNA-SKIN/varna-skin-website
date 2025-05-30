@@ -9,8 +9,8 @@ const Specialities = () => {
       {/* Header */}
       <section className="bg-hero-gradient py-16 px-4 sm:px-6 lg:px-8">
         <div className="max-w-7xl mx-auto text-center">
-          <h1 className="text-4xl md:text-5xl font-bold text-primary mb-4">Our Specialities</h1>
-          <p className="text-lg text-gray-700">
+          <h1 className="text-4xl md:text-5xl font-bold text-black-text mb-4">Our Specialities</h1>
+          <p className="text-lg text-gray-text">
             Comprehensive treatments for all your skin, hair, and wellness needs
           </p>
         </div>
@@ -22,14 +22,14 @@ const Specialities = () => {
       {/* CTA Section */}
       <section className="py-16 px-4 sm:px-6 lg:px-8 bg-gray-50">
         <div className="max-w-4xl mx-auto text-center">
-          <h2 className="text-3xl font-bold text-primary mb-6">
+          <h2 className="text-3xl font-bold text-black-text mb-6">
             Ready to Start Your Journey?
           </h2>
-          <p className="text-lg text-gray-700 mb-8">
+          <p className="text-lg text-gray-text mb-8">
             Book a consultation with our experts to discuss the best treatment plan for you.
           </p>
           <Link to="/book-appointment">
-            <Button className="bg-accent hover:bg-accent/90 text-primary font-semibold px-8 py-3 text-lg">
+            <Button className="bg-primary hover:brightness-90 text-white font-semibold px-8 py-3 text-lg transition-all duration-300 hover:scale-105">
               Book Consultation
             </Button>
           </Link>

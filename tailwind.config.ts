@@ -29,20 +29,20 @@ export default {
 				background: 'hsl(var(--background))',
 				foreground: 'hsl(var(--foreground))',
 				primary: {
-					DEFAULT: '#1E3A8A', // Soft Blue
-					foreground: '#ffffff'
+					DEFAULT: '#00BFA6', // Primary Blue-Green
+					foreground: '#FFFFFF'
 				},
 				secondary: {
 					DEFAULT: '#FFFFFF', // White
-					foreground: '#1E3A8A'
+					foreground: '#00BFA6'
 				},
 				accent: {
-					DEFAULT: '#D4AF37', // Subtle Gold
-					foreground: '#1E3A8A'
+					DEFAULT: '#F7931E', // Orange
+					foreground: '#000000'
 				},
 				muted: {
 					DEFAULT: '#FFFFFF',
-					foreground: '#4B5563'
+					foreground: '#4F4F4F'
 				},
 				destructive: {
 					DEFAULT: 'hsl(var(--destructive))',
@@ -65,7 +65,10 @@ export default {
 					'accent-foreground': 'hsl(var(--sidebar-accent-foreground))',
 					border: 'hsl(var(--sidebar-border))',
 					ring: 'hsl(var(--sidebar-ring))'
-				}
+				},
+				'navy-dark': '#1C2A3A', // Dark Navy Blue
+				'gray-text': '#4F4F4F', // Dark Gray text
+				'black-text': '#000000' // Black text
 			},
 			backgroundImage: {
 				'hero-gradient': 'linear-gradient(135deg, #FFFFFF 0%, #F8F9FA 50%, #F1F3F4 100%)',

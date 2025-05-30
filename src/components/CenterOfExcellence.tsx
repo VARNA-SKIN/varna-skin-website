@@ -48,14 +48,14 @@ const CenterOfExcellence = () => {
                     className="w-full h-48 object-cover rounded-lg mb-4"
                     loading="lazy"
                   />
-                  <h3 className="text-xl font-bold text-primary mb-3 group-hover:text-accent transition-colors duration-300">
+                  <h3 className="text-xl font-bold text-black-text mb-3 group-hover:text-accent transition-colors duration-300">
                     {treatment.name}
                   </h3>
-                  <p className="text-gray-600 mb-4 text-sm leading-relaxed">
+                  <p className="text-gray-text mb-4 text-sm leading-relaxed">
                     {treatment.description}
                   </p>
                   <Button 
-                    className="bg-primary hover:bg-accent text-white font-semibold w-full transition-all duration-300"
+                    className="bg-primary hover:brightness-90 text-white font-semibold w-full transition-all duration-300 hover:scale-105"
                   >
                     Know More
                   </Button>

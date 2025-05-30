@@ -1,4 +1,3 @@
-
 import { useState, useMemo } from "react";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
@@ -210,31 +209,31 @@ const SpecialitiesEnhanced = () => {
           <TabsList className="grid w-full grid-cols-5 mb-8 bg-gray-100">
             <TabsTrigger 
               value="all" 
-              className="data-[state=active]:bg-white data-[state=active]:text-primary data-[state=active]:border-b-2 data-[state=active]:border-accent"
+              className="data-[state=active]:bg-white data-[state=active]:text-primary data-[state=active]:border-b-2 data-[state=active]:border-accent transition-all duration-300"
             >
               All
             </TabsTrigger>
             <TabsTrigger 
               value="skin"
-              className="data-[state=active]:bg-white data-[state=active]:text-primary data-[state=active]:border-b-2 data-[state=active]:border-accent"
+              className="data-[state=active]:bg-white data-[state=active]:text-primary data-[state=active]:border-b-2 data-[state=active]:border-accent transition-all duration-300"
             >
               Skin
             </TabsTrigger>
             <TabsTrigger 
               value="laser"
-              className="data-[state=active]:bg-white data-[state=active]:text-primary data-[state=active]:border-b-2 data-[state=active]:border-accent"
+              className="data-[state=active]:bg-white data-[state=active]:text-primary data-[state=active]:border-b-2 data-[state=active]:border-accent transition-all duration-300"
             >
               Laser
             </TabsTrigger>
             <TabsTrigger 
               value="antiaging"
-              className="data-[state=active]:bg-white data-[state=active]:text-primary data-[state=active]:border-b-2 data-[state=active]:border-accent"
+              className="data-[state=active]:bg-white data-[state=active]:text-primary data-[state=active]:border-b-2 data-[state=active]:border-accent transition-all duration-300"
             >
               Anti-Aging
             </TabsTrigger>
             <TabsTrigger 
               value="gynecology"
-              className="data-[state=active]:bg-white data-[state=active]:text-primary data-[state=active]:border-b-2 data-[state=active]:border-accent"
+              className="data-[state=active]:bg-white data-[state=active]:text-primary data-[state=active]:border-b-2 data-[state=active]:border-accent transition-all duration-300"
             >
               Aesthetic Gynecology
             </TabsTrigger>
@@ -244,16 +243,16 @@ const SpecialitiesEnhanced = () => {
             {/* Treatments Grid */}
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
               {filteredTreatments.map((treatment, index) => (
-                <Card key={index} className="hover:shadow-lg transition-shadow duration-300 bg-white">
+                <Card key={index} className="hover:shadow-lg transition-shadow duration-300 bg-white border border-gray-200 hover:border-accent">
                   <CardHeader>
-                    <CardTitle className="text-lg text-primary">{treatment.name}</CardTitle>
+                    <CardTitle className="text-lg text-black-text">{treatment.name}</CardTitle>
                   </CardHeader>
                   <CardContent>
-                    <p className="text-gray-600 mb-4">{treatment.description}</p>
+                    <p className="text-gray-text mb-4">{treatment.description}</p>
                     <Link to={treatment.path}>
                       <Button 
                         variant="outline" 
-                        className="w-full hover:bg-primary hover:text-white border-primary text-primary"
+                        className="w-full hover:bg-primary hover:text-white border-primary text-primary transition-all duration-300 hover:scale-105"
                       >
                         Learn More
                       </Button>
@@ -265,7 +264,7 @@ const SpecialitiesEnhanced = () => {
             
             {filteredTreatments.length === 0 && (
               <div className="text-center py-12">
-                <p className="text-gray-500 text-lg">No treatments found matching your search.</p>
+                <p className="text-gray-text text-lg">No treatments found matching your search.</p>
               </div>
             )}
           </TabsContent>

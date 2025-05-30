@@ -20,7 +20,7 @@ const Navbar = () => {
   const isActive = (path: string) => location.pathname === path;
 
   return (
-    <nav className="fixed top-0 left-0 right-0 bg-white shadow-md z-50">
+    <nav className="fixed top-0 left-0 right-0 bg-navy-dark shadow-md z-50">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-16">
           {/* Logo */}
@@ -39,10 +39,10 @@ const Navbar = () => {
               <Link
                 key={item.name}
                 to={item.path}
-                className={`relative px-3 py-2 text-sm font-medium transition-colors duration-300 ${
+                className={`relative px-3 py-2 text-sm font-medium transition-all duration-300 ${
                   isActive(item.path)
-                    ? "text-accent"
-                    : "text-primary hover:text-accent"
+                    ? "text-primary"
+                    : "text-white hover:text-accent"
                 } after:absolute after:bottom-0 after:left-0 after:h-0.5 after:w-full after:bg-accent after:scale-x-0 after:transition-transform after:duration-300 hover:after:scale-x-100 ${
                   isActive(item.path) ? "after:scale-x-100" : ""
                 }`}
@@ -56,7 +56,7 @@ const Navbar = () => {
           <div className="md:hidden">
             <button
               onClick={() => setIsMenuOpen(!isMenuOpen)}
-              className="text-primary hover:text-accent transition-colors duration-300 p-2"
+              className="text-white hover:text-accent transition-colors duration-300 p-2"
               aria-expanded={isMenuOpen}
               aria-controls="mobile-menu"
               aria-label="Toggle navigation menu"
@@ -69,7 +69,7 @@ const Navbar = () => {
         {/* Mobile Navigation */}
         {isMenuOpen && (
           <div className="md:hidden" id="mobile-menu">
-            <div className="px-2 pt-2 pb-3 space-y-1 bg-white border-t border-gray-200 shadow-lg">
+            <div className="px-2 pt-2 pb-3 space-y-1 bg-navy-dark border-t border-gray-200 shadow-lg">
               {navItems.map((item) => (
                 <Link
                   key={item.name}
@@ -77,8 +77,8 @@ const Navbar = () => {
                   onClick={() => setIsMenuOpen(false)}
                   className={`block px-3 py-2 text-base font-medium transition-colors duration-300 rounded-md ${
                     isActive(item.path)
-                      ? "text-accent bg-primary/10"
-                      : "text-primary hover:text-accent hover:bg-primary/5"
+                      ? "text-primary bg-white/10"
+                      : "text-white hover:text-accent hover:bg-white/5"
                   }`}
                 >
                   {item.name}
