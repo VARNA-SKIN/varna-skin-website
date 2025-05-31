@@ -23,7 +23,7 @@ import gfcImg from "../assets/images/Growth Factor Concentrate Therapy.jpeg";
 import antiAgingImg from "../assets/images/Anti-Aging Treatment.jpg";
 import permanentEyebrowsImg from "../assets/images/Permanent Eyebrows.jpg";
 import earlobeRepairImg from "../assets/images/EARLOBE REPAIR.jpg";
-import prpImg from "../assets/images/PRP for Face and Hair.jpeg";
+import prpImg from "../assets/images/PRP For Face And Hair.jpeg";
 import nailSurgeryImg from "../assets/images/Nail Surgery.jpeg";
 import hairTransplantationImg from "../assets/images/Hair Transplantation.jpg";
 import scalpMicropigmentationImg from "../assets/images/Scalp Micropigmentation.jpg";
