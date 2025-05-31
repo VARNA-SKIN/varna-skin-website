@@ -1,4 +1,3 @@
-
 import { Button } from "@/components/ui/button";
 import { Link } from "react-router-dom";
 import SpecialitiesEnhanced from "@/components/SpecialitiesEnhanced";
@@ -9,7 +8,7 @@ const Specialities = () => {
       {/* Header */}
       <section className="bg-hero-gradient py-16 px-4 sm:px-6 lg:px-8">
         <div className="max-w-7xl mx-auto text-center">
-          <h1 className="text-4xl md:text-5xl font-bold text-black-text mb-4">Our Specialities</h1>
+          <h1 className="text-4xl md:text-5xl font-bold text-primary mb-4">Our Specialities</h1>
           <p className="text-lg text-gray-text">
             Comprehensive treatments for all your skin, hair, and wellness needs
           </p>

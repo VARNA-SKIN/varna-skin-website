@@ -203,7 +203,7 @@ const BookAppointment = () => {
 
               <Button 
                 onClick={handleSubmit}
-                className="w-full bg-accent hover:bg-accent/90 text-primary font-semibold py-3 text-lg"
+                className="w-full bg-accent hover:bg-accent/90 text-white font-semibold py-3 text-lg"
               >
                 Book Appointment
               </Button>

@@ -1,4 +1,3 @@
-
 import { useState } from "react";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
@@ -69,7 +68,7 @@ const Contact = () => {
                     </CardTitle>
                   </CardHeader>
                   <CardContent>
-                    <p className="text-gray-700">contact@drvarnaclinic.com</p>
+                    <p className="text-gray-700">contact@varnaskin.com</p>
                     <p className="text-sm text-gray-500">We'll respond within 24 hours</p>
                   </CardContent>
                 </Card>
@@ -175,7 +174,7 @@ const Contact = () => {
 
                   <Button 
                     onClick={handleSubmit}
-                    className="w-full bg-accent hover:bg-accent/90 text-primary font-semibold py-3 text-lg"
+                    className="w-full bg-accent hover:bg-accent/90 text-white font-semibold py-3 text-lg"
                   >
                     Send Message
                   </Button>

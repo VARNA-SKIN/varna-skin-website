@@ -1,7 +1,7 @@
-
 import { useState } from "react";
 import { Link, useLocation } from "react-router-dom";
 import { Menu, X } from "lucide-react";
+import logo from "../assets/images/logo.jpg";
 
 const Navbar = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -20,17 +20,21 @@ const Navbar = () => {
   const isActive = (path: string) => location.pathname === path;
 
   return (
-    <nav className="fixed top-0 left-0 right-0 bg-navy-dark shadow-md z-50">
+    <nav className="fixed top-0 left-0 right-0 bg-gradient-to-r from-navy-dark via-navy-light to-navy-dark shadow-md z-50 text-white">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex justify-between items-center h-16">
-          {/* Logo */}
-          <Link to="/" className="flex items-center">
+        <div className="flex justify-between items-center h-20">
+          {/* Logo and Brand */}
+          <Link to="/" className="flex items-center space-x-4">
             <img 
-              src="/src/assets/images/logo.png" 
+              src={logo}
               alt="Dr. Varna's Skin, Hair & Laser Clinic Logo"
-              className="h-12 w-auto"
+              className="h-16 w-16 rounded-full bg-white p-1 shadow-md"
               loading="eager"
             />
+            <div className="flex flex-col">
+              <span className="text-primary font-bold text-3xl font-[cursive] leading-6" style={{fontFamily: 'cursive, Poppins, sans-serif'}}>Dr. Varna</span>
+              <span className="text-white text-lg font-semibold underline decoration-primary decoration-2 mt-1">Dermatologist</span>
+            </div>
           </Link>
 
           {/* Desktop Navigation */}

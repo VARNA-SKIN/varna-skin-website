@@ -1,32 +1,35 @@
-
 import { Link } from "react-router-dom";
 import { Card, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
+import acneMainpage from "../assets/images/acne mainpage.jpg";
+import skinWhitening from "../assets/images/54275.jpg";
+import prp from "../assets/images/prp.jpg";
+import hairTransplant from "../assets/images/11672123.jpg";
 
 const CenterOfExcellence = () => {
   const excellenceTreatments = [
     {
       name: "Acne & Acne Scars Treatment",
       description: "Transform your skin with advanced treatments to reduce acne and scars.",
-      image: "/src/assets/images/acne-and-acne-scars-treatment.png",
+      image: acneMainpage,
       path: "/treatments/acne-scars"
     },
     {
       name: "Skin Whitening",
       description: "Brighten your complexion safely with our effective whitening treatments.",
-      image: "/src/assets/images/skin-whitening.png",
+      image: skinWhitening,
       path: "/treatments/skin-whitening"
     },
     {
       name: "PRP for Face and Hair",
       description: "Rejuvenate your face and stimulate hair growth with PRP.",
-      image: "/src/assets/images/prp-treatment.png",
+      image: prp,
       path: "/treatments/prp"
     },
     {
       name: "Hair Transplantation",
       description: "Regain fuller hair with advanced transplantation techniques.",
-      image: "/src/assets/images/hair-transplantation.png",
+      image: hairTransplant,
       path: "/treatments/hair-transplantation"
     }
   ];

@@ -1,4 +1,3 @@
-
 import type { Config } from "tailwindcss";
 
 export default {
@@ -67,6 +66,7 @@ export default {
 					ring: 'hsl(var(--sidebar-ring))'
 				},
 				'navy-dark': '#1C2A3A', // Dark Navy Blue
+				'navy-light': '#32475b', // Lighter Navy Blue
 				'gray-text': '#4F4F4F', // Dark Gray text
 				'black-text': '#000000' // Black text
 			},

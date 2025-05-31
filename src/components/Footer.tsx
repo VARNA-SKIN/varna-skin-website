@@ -1,5 +1,5 @@
-
 import { Link } from "react-router-dom";
+import logo from "../assets/images/logo.jpg";
 
 const Footer = () => {
   const navItems = [
@@ -13,28 +13,30 @@ const Footer = () => {
   ];
 
   return (
-    <footer className="bg-navy-dark text-white py-8">
+    <footer className="bg-gradient-to-r from-navy-dark via-navy-light to-navy-dark text-white py-8">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        {/* Logo Section */}
-        <div className="text-center mb-8">
-          <img 
-            src="/src/assets/images/logo.png" 
-            alt="Dr. Varna's Skin, Hair & Laser Clinic Logo"
-            className="h-16 w-auto mx-auto mb-4"
-            loading="lazy"
-          />
-        </div>
-
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-          {/* Clinic Info */}
-          <div>
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 items-start">
+          {/* Clinic Info + Logo */}
+          <div className="flex flex-col items-start">
+            <div className="flex items-center space-x-4 mb-4">
+              <img 
+                src={logo}
+                alt="Dr. Varna's Skin, Hair & Laser Clinic Logo"
+                className="h-20 w-20 rounded-full bg-white p-1 shadow-md"
+                loading="lazy"
+              />
+              <div className="flex flex-col">
+                <span className="text-primary font-bold text-2xl font-[cursive] leading-6" style={{fontFamily: 'cursive, Poppins, sans-serif'}}>Dr. Varna</span>
+                <span className="text-white text-base font-semibold underline decoration-primary decoration-2 mt-1">Dermatologist</span>
+              </div>
+            </div>
             <h3 className="text-xl font-bold mb-4 text-primary">Dr. Varna's Skin, Hair & Laser Clinic</h3>
             <p className="text-gray-300 mb-4">
               Expert Dermatology and Aesthetic Gynecology Care
             </p>
             <div className="space-y-2 text-gray-300">
               <p>Phone: +91 1234567890</p>
-              <p>Email: contact@drvarnaclinic.com</p>
+              <p>Email: contact@varnaskin.com</p>
               <p>Address: 1st floor, above CumexDiagnostics, Palakottalu, Gayatrisestates, Kurnool - 518002</p>
             </div>
           </div>
@@ -67,7 +69,7 @@ const Footer = () => {
         </div>
 
         <div className="border-t border-gray-600 mt-8 pt-6 text-center text-gray-300">
-          <p>&copy; 2024 Dr. Varna's Skin, Hair & Laser Clinic. All rights reserved.</p>
+          <p>&copy; 2025 Dr. Varna's Skin, Hair & Laser Clinic. All rights reserved.</p>
         </div>
       </div>
     </footer>
