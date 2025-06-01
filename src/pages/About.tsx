@@ -21,34 +21,13 @@ const About = () => {
             Our Expert Team
           </h2>
           
-          {/* Dr. Varna - Image on left, description on right */}
+
+          {/* Dr. Anusha - Image on left, description on right */}
           <div className="flex flex-col md:flex-row items-center gap-8 mb-16">
             <div className="w-full md:w-1/2">
               <img 
                 src={doctor1}
-                alt="Dr. Varna, Dermatologist at Dr. Varna's Clinic"
-                className="w-full max-w-xs h-64 mx-auto object-cover shadow-lg"
-                style={{ aspectRatio: '400/600' }}
-                loading="lazy"
-              />
-            </div>
-            <div className="w-full md:w-1/2">
-              <h3 className="text-2xl font-bold text-black-text mb-4">Dr. Varna</h3>
-              <p className="text-gray-text leading-relaxed">
-                Dermatologist with over 15 years of experience in skin, hair, and laser treatments. 
-                Dr. Varna is dedicated to helping patients achieve flawless skin through personalized 
-                care and advanced technology. She specializes in cutting-edge laser treatments, 
-                aesthetic procedures, and comprehensive skin health management.
-              </p>
-            </div>
-          </div>
-
-          {/* Dr. Anusha - Image on right, description on left */}
-          <div className="flex flex-col md:flex-row-reverse items-center gap-8 mb-16">
-            <div className="w-full md:w-1/2">
-              <img 
-                src={doctor1}
-                alt="Dr. Anusha, Aesthetic Gynecologist at Dr. Varna's Clinic"
+                alt="Dr. Anusha, Dermatologist at Dr. Varna's Clinic"
                 className="w-full max-w-xs h-64 mx-auto object-cover shadow-lg"
                 style={{ aspectRatio: '400/600' }}
                 loading="lazy"
@@ -57,10 +36,26 @@ const About = () => {
             <div className="w-full md:w-1/2">
               <h3 className="text-2xl font-bold text-black-text mb-4">Dr. Anusha</h3>
               <p className="text-gray-text leading-relaxed">
-                Aesthetic Gynecologist with a focus on feminine wellness. Dr. Anusha combines 
-                expertise with compassion to provide safe, effective treatments for intimate concerns. 
-                She is committed to enhancing women's quality of life through innovative aesthetic 
-                gynecology procedures and holistic wellness approaches.
+                Dermatologist with a focus on skin, hair, and laser treatments. Dr. Anusha is dedicated to helping patients achieve flawless skin through personalized care and advanced technology. She specializes in cutting-edge laser treatments, aesthetic procedures, and comprehensive skin health management.
+              </p>
+            </div>
+          </div>
+
+          {/* Dr. Vijaya Lakshmi - Image on right, description on left */}
+          <div className="flex flex-col md:flex-row-reverse items-center gap-8 mb-16">
+            <div className="w-full md:w-1/2">
+              <img 
+                src={doctor1}
+                alt="Dr. Vijaya Lakshmi, Aesthetic Gynecologist at Dr. Varna's Clinic"
+                className="w-full max-w-xs h-64 mx-auto object-cover shadow-lg"
+                style={{ aspectRatio: '400/600' }}
+                loading="lazy"
+              />
+            </div>
+            <div className="w-full md:w-1/2">
+              <h3 className="text-2xl font-bold text-black-text mb-4">Dr. Vijaya Lakshmi</h3>
+              <p className="text-gray-text leading-relaxed">
+                Aesthetic Gynecologist with a focus on feminine wellness. Dr. Vijaya Lakshmi combines expertise with compassion to provide safe, effective treatments for intimate concerns. She is committed to enhancing women's quality of life through innovative aesthetic gynecology procedures and holistic wellness approaches.
               </p>
             </div>
           </div>

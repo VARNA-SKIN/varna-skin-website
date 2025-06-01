@@ -9,6 +9,7 @@ import Home from "./pages/Home";
 import About from "./pages/About";
 import Specialities from "./pages/Specialities";
 import Blogs from "./pages/Blogs";
+import BlogPost from "./pages/BlogPost";
 import Gallery from "./pages/Gallery";
 import Contact from "./pages/Contact";
 import BookAppointment from "./pages/BookAppointment";
@@ -22,6 +23,22 @@ import ChemicalPeelPage from "./pages/treatments/ChemicalPeelPage";
 import HydradermabrasionPage from "./pages/treatments/HydradermabrasionPage";
 import SkinRejuvenationPage from "./pages/treatments/SkinRejuvenationPage";
 import LaserHairRemovalPage from "./pages/treatments/LaserHairRemovalPage";
+import StretchMarks from "./pages/treatments/StretchMarks";
+import RFRemovalPage from "./pages/treatments/RFRemovalPage";
+import VitiligoSurgeriesPage from "./pages/treatments/VitiligoSurgeriesPage";
+import CarbonToningPage from "./pages/treatments/CarbonToningPage";
+import LaserTattooRemovalPage from "./pages/treatments/LaserTattooRemovalPage";
+import LaserToningPage from "./pages/treatments/LaserToningPage";
+import MNRFPage from "./pages/treatments/MNRFPage";
+import WrinklesPage from "./pages/treatments/WrinklesPage";
+import GFCTherapyPage from "./pages/treatments/GFCTherapyPage";
+import AntiAgingPage from "./pages/treatments/AntiAgingPage";
+import PermanentEyebrowsPage from "./pages/treatments/PermanentEyebrowsPage";
+import EarlobeRepairPage from "./pages/treatments/EarlobeRepairPage";
+import PRPPage from "./pages/treatments/PRPPage";
+import NailSurgeryPage from "./pages/treatments/NailSurgeryPage";
+import HairTransplantationPage from "./pages/treatments/HairTransplantationPage";
+import ScalpMicropigmentationPage from "./pages/treatments/ScalpMicropigmentationPage";
 
 // Placeholder component for remaining treatments
 import PlaceholderTreatment from "./components/PlaceholderTreatment";
@@ -53,6 +70,7 @@ const App = () => (
               <Route path="/about" element={<About />} />
               <Route path="/specialities" element={<Specialities />} />
               <Route path="/blogs" element={<Blogs />} />
+              <Route path="/blogs/:id" element={<BlogPost />} />
               <Route path="/gallery" element={<Gallery />} />
               <Route path="/contact" element={<Contact />} />
               <Route path="/book-appointment" element={<BookAppointment />} />
@@ -65,24 +83,25 @@ const App = () => (
               <Route path="/treatments/hydradermabrasion" element={<HydradermabrasionPage />} />
               <Route path="/treatments/skin-rejuvenation" element={<SkinRejuvenationPage />} />
               <Route path="/treatments/laser-hair-removal" element={<LaserHairRemovalPage />} />
+              <Route path="/treatments/stretch-marks" element={<StretchMarks />} />
+              <Route path="/treatments/rf-removal" element={<RFRemovalPage />} />
+              <Route path="/treatments/vitiligo-surgeries" element={<VitiligoSurgeriesPage />} />
+              <Route path="/treatments/carbon-toning" element={<CarbonToningPage />} />
+              <Route path="/treatments/laser-tattoo-removal" element={<LaserTattooRemovalPage />} />
+              <Route path="/treatments/laser-toning" element={<LaserToningPage />} />
+              <Route path="/treatments/mnrf" element={<MNRFPage />} />
+              <Route path="/treatments/wrinkles" element={<WrinklesPage />} />
+              <Route path="/treatments/gfc-therapy" element={<GFCTherapyPage />} />
+              <Route path="/treatments/antiaging" element={<AntiAgingPage />} />
+              <Route path="/treatments/permanent-eyebrows" element={<PermanentEyebrowsPage />} />
+              <Route path="/treatments/earlobe-repair" element={<EarlobeRepairPage />} />
+              <Route path="/treatments/prp" element={<PRPPage />} />
+              <Route path="/treatments/nail-surgery" element={<NailSurgeryPage />} />
+              <Route path="/treatments/hair-transplantation" element={<HairTransplantationPage />} />
+              <Route path="/treatments/scalp-micropigmentation" element={<ScalpMicropigmentationPage />} />
               
               {/* Placeholder routes for remaining treatments */}
-              <Route path="/treatments/stretch-marks" element={<PlaceholderTreatment title="Stretch Marks Treatment" />} />
-              <Route path="/treatments/carbon-toning" element={<PlaceholderTreatment title="Carbon Toning" />} />
-              <Route path="/treatments/laser-tattoo-removal" element={<PlaceholderTreatment title="Laser Tattoo Removal" />} />
-              <Route path="/treatments/wrinkles" element={<PlaceholderTreatment title="Wrinkles Treatment" />} />
-              <Route path="/treatments/gfc-therapy" element={<PlaceholderTreatment title="Growth Factor Concentrate Therapy" />} />
-              <Route path="/treatments/rf-removal" element={<PlaceholderTreatment title="Corn/Wart/Skin Tag Removal by RF" />} />
-              <Route path="/treatments/prp" element={<PlaceholderTreatment title="PRP for Face and Hair" />} />
-              <Route path="/treatments/permanent-eyebrows" element={<PlaceholderTreatment title="Permanent Eyebrows" />} />
               <Route path="/treatments/laser-toning" element={<PlaceholderTreatment title="Laser Toning (Hollywood Facial)" />} />
-              <Route path="/treatments/nail-surgery" element={<PlaceholderTreatment title="Nail Surgery" />} />
-              <Route path="/treatments/earlobe-repair" element={<PlaceholderTreatment title="Earlobe Repair" />} />
-              <Route path="/treatments/antiaging" element={<PlaceholderTreatment title="Antiaging Treatments" />} />
-              <Route path="/treatments/hair-transplantation" element={<PlaceholderTreatment title="Hair Transplantation" />} />
-              <Route path="/treatments/scalp-micropigmentation" element={<PlaceholderTreatment title="Scalp Micropigmentation" />} />
-              <Route path="/treatments/vitiligo-surgeries" element={<PlaceholderTreatment title="Vitiligo Surgeries" />} />
-              <Route path="/treatments/mnrf" element={<PlaceholderTreatment title="MNRF Treatment" />} />
               <Route path="/treatments/aesthetic-gynecology" element={<PlaceholderTreatment title="Aesthetic Gynecology" />} />
               <Route path="/treatments/vaginal-rejuvenation" element={<PlaceholderTreatment title="Vaginal Rejuvenation" />} />
               <Route path="/treatments/feminine-wellness" element={<PlaceholderTreatment title="Feminine Wellness" />} />

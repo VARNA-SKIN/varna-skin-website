@@ -1,172 +1,76 @@
-
-import { Button } from "@/components/ui/button";
-import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
-import { Link } from "react-router-dom";
+import TreatmentTemplate from "@/components/TreatmentTemplate";
 
 const LaserHairRemovalPage = () => {
-  return (
-    <div className="pt-16">
-      {/* Header */}
-      <section className="bg-hero-gradient py-16 px-4 sm:px-6 lg:px-8">
-        <div className="max-w-7xl mx-auto text-center">
-          <h1 className="text-4xl md:text-5xl font-bold text-[#1E3A8A] mb-4">Laser Hair Removal</h1>
-        </div>
-      </section>
+  const treatmentData = {
+    title: "Laser Hair Removal",
+    introduction: "Welcome to Dr. Varna's Skin, Hair & Laser Clinic, your trusted destination for smooth, hair-free skin. Led by the esteemed Dr. Varna, our clinic specializes in advanced laser hair removal treatments, offering a safe, effective solution for long-lasting hair reduction. With a commitment to cutting-edge technology and personalized care, we help you achieve effortless confidence by eliminating the need for constant shaving or waxing.",
+    whyChoose: [
+      {
+        title: "Expertise That Matters",
+        description: "Dr. Varna, a distinguished dermatologist renowned for expertise in laser hair removal, brings years of experience and a deep understanding of skin and hair science. Her precise, client-centered approach ensures optimal outcomes tailored to your unique needs."
+      },
+      {
+        title: "Tailored Treatment Plans",
+        description: "We recognize that hair growth patterns, skin types, and hair removal goals vary from person to person. Our personalized laser hair removal plans are meticulously crafted to address your specific concerns, ensuring effective results across areas like the face, legs, arms, or bikini line."
+      },
+      {
+        title: "Cutting-Edge Technology",
+        description: "Leveraging the latest advancements in 2025, our clinic uses state-of-the-art laser systems, such as the diode laser and Nd:YAG laser, optimized for all skin types. These technologies deliver precise, comfortable hair removal with minimal sessions and downtime."
+      }
+    ],
+    treatments: [
+      {
+        title: "Diode Laser Hair Removal",
+        description: "Our advanced diode laser targets hair follicles with high precision, effectively reducing hair growth in areas like the legs, underarms, and bikini line. Safe for light to medium skin tones, it offers long-lasting results with minimal discomfort, enhanced by integrated cooling systems."
+      },
+      {
+        title: "Nd:YAG Laser Hair Removal",
+        description: "Ideal for darker skin tones, the Nd:YAG laser penetrates deeper to target coarse hair while minimizing skin irritation. This 2025 technology ensures safe, effective hair reduction for a wider complexion range, perfect for areas like the back or chest."
+      },
+      {
+        title: "Combination Laser Therapy",
+        description: "For clients with mixed hair types or skin tones, we combine diode and Nd:YAG lasers to optimize results. This tailored approach ensures comprehensive hair removal across multiple areas, delivering smooth, consistent outcomes in fewer sessions."
+      },
+      {
+        title: "Post-Treatment Skincare",
+        description: "We provide specialized post-treatment products, including soothing aloe vera-based gels and SPF 50+ sunscreens, to calm the skin and protect against irritation. Our aftercare guidance ensures lasting smoothness and skin health."
+      }
+    ],
+    whatToExpect: [
+      {
+        title: "Consultation",
+        description: "Your journey begins with a thorough consultation with Dr. Varna, who will assess your skin type, hair characteristics, and goals to create a customized laser hair removal plan."
+      },
+      {
+        title: "Procedure",
+        description: "Performed in our elegant, state-of-the-art facility, sessions take 10–60 minutes, depending on the treatment area. A cooling device or gel ensures comfort, with a mild snapping sensation during laser application."
+      },
+      {
+        title: "Results",
+        description: "Hair reduction is visible after 1–2 sessions, with 6–8 sessions, spaced 4–8 weeks apart, typically required for optimal, long-lasting results. Up to 80–90% hair reduction is achievable, with occasional maintenance sessions."
+      },
+      {
+        title: "Downtime",
+        description: "Minimal; expect mild redness or sensitivity for 1–2 days. Detailed aftercare, including avoiding sun exposure and hot showers, supports skin recovery and maximizes results."
+      }
+    ],
+    whyMatters: [
+      {
+        title: "Long-term Solution",
+        description: "Unwanted hair can be a persistent inconvenience, requiring time-consuming maintenance through shaving, waxing, or threading. Laser hair removal offers a long-term solution by targeting hair follicles to reduce growth, providing smooth skin with minimal effort."
+      },
+      {
+        title: "Advanced Technology",
+        description: "In 2025, advancements in laser technology, such as adaptive pulse control and broader skin-type compatibility, make treatments safer, faster, and more effective."
+      },
+      {
+        title: "Expert Care",
+        description: "At our clinic, we combine these innovations with expert care to deliver a comfortable, confidence-boosting experience."
+      }
+    ]
+  };
 
-      {/* Introduction */}
-      <section className="py-8 px-4 sm:px-6 lg:px-8 bg-white">
-        <div className="max-w-4xl mx-auto">
-          <Card className="shadow-md">
-            <CardContent className="p-8">
-              <p className="text-[#4B5563] text-base leading-relaxed">
-                Welcome to Dr. Varna's Skin, Hair & Laser Clinic, your solution for smooth, hair-free skin. Led by Dr. Anusha, our laser hair removal treatments are safe, effective, and tailored to your needs.
-              </p>
-            </CardContent>
-          </Card>
-        </div>
-      </section>
-
-      {/* Why Choose Section */}
-      <section className="py-8 px-4 sm:px-6 lg:px-8 bg-secondary">
-        <div className="max-w-7xl mx-auto">
-          <h2 className="text-3xl font-bold text-[#1E3A8A] text-center mb-8">
-            Why Choose Dr. Varna's Skin, Hair & Laser Clinic?
-          </h2>
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-            <Card className="hover:shadow-lg transition-shadow duration-300">
-              <CardHeader>
-                <CardTitle className="text-lg text-[#1E3A8A]">Expert Precision</CardTitle>
-              </CardHeader>
-              <CardContent>
-                <p className="text-[#4B5563]">
-                  Dr. Anusha's expertise ensures precise and safe laser hair removal for all skin types.
-                </p>
-              </CardContent>
-            </Card>
-
-            <Card className="hover:shadow-lg transition-shadow duration-300">
-              <CardHeader>
-                <CardTitle className="text-lg text-[#1E3A8A]">Advanced Laser Technology</CardTitle>
-              </CardHeader>
-              <CardContent>
-                <p className="text-[#4B5563]">
-                  We use state-of-the-art lasers to deliver long-lasting results with minimal discomfort.
-                </p>
-              </CardContent>
-            </Card>
-
-            <Card className="hover:shadow-lg transition-shadow duration-300">
-              <CardHeader>
-                <CardTitle className="text-lg text-[#1E3A8A]">Customized Sessions</CardTitle>
-              </CardHeader>
-              <CardContent>
-                <p className="text-[#4B5563]">
-                  Each treatment is tailored to your hair type and skin tone, ensuring optimal outcomes.
-                </p>
-              </CardContent>
-            </Card>
-          </div>
-        </div>
-      </section>
-
-      {/* Our Treatments Section */}
-      <section className="py-8 px-4 sm:px-6 lg:px-8 bg-white">
-        <div className="max-w-7xl mx-auto">
-          <h2 className="text-3xl font-bold text-[#1E3A8A] text-center mb-8">
-            Our Laser Hair Removal Services
-          </h2>
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-            <Card className="hover:shadow-lg transition-shadow duration-300">
-              <CardHeader>
-                <CardTitle className="text-lg text-[#1E3A8A]">Diode Laser Technology</CardTitle>
-              </CardHeader>
-              <CardContent>
-                <p className="text-[#4B5563]">
-                  Our advanced diode lasers target hair follicles, providing effective and long-lasting hair removal.
-                </p>
-              </CardContent>
-            </Card>
-
-            <Card className="hover:shadow-lg transition-shadow duration-300">
-              <CardHeader>
-                <CardTitle className="text-lg text-[#1E3A8A]">Full-Body Treatments</CardTitle>
-              </CardHeader>
-              <CardContent>
-                <p className="text-[#4B5563]">
-                  From legs to underarms, we offer comprehensive hair removal for all areas of the body.
-                </p>
-              </CardContent>
-            </Card>
-
-            <Card className="hover:shadow-lg transition-shadow duration-300">
-              <CardHeader>
-                <CardTitle className="text-lg text-[#1E3A8A]">Pain-Free Options</CardTitle>
-              </CardHeader>
-              <CardContent>
-                <p className="text-[#4B5563]">
-                  Our cooling technology ensures a comfortable experience during each session.
-                </p>
-              </CardContent>
-            </Card>
-
-            <Card className="hover:shadow-lg transition-shadow duration-300">
-              <CardHeader>
-                <CardTitle className="text-lg text-[#1E3A8A]">Post-Treatment Care</CardTitle>
-              </CardHeader>
-              <CardContent>
-                <p className="text-[#4B5563]">
-                  We provide guidance and products to maintain smooth, irritation-free skin after treatment.
-                </p>
-              </CardContent>
-            </Card>
-          </div>
-        </div>
-      </section>
-
-      {/* Before and After */}
-      <section className="py-8 px-4 sm:px-6 lg:px-8 bg-secondary">
-        <div className="max-w-4xl mx-auto">
-          <h2 className="text-3xl font-bold text-[#1E3A8A] text-center mb-8">
-            Before and After Treatment Results
-          </h2>
-          <Card className="shadow-md">
-            <CardContent className="p-8">
-              <div className="flex flex-col md:flex-row gap-4 items-center">
-                <div className="flex-1 text-center">
-                  <div className="w-72 h-72 mx-auto bg-[#D1D5DB] rounded-lg mb-4 flex items-center justify-center">
-                    <span className="text-gray-600 font-medium">Before Treatment</span>
-                  </div>
-                </div>
-                <div className="hidden md:block w-px h-72 bg-gray-300"></div>
-                <div className="flex-1 text-center">
-                  <div className="w-72 h-72 mx-auto bg-[#F3F4F6] rounded-lg mb-4 flex items-center justify-center">
-                    <span className="text-gray-600 font-medium">After Treatment</span>
-                  </div>
-                </div>
-              </div>
-            </CardContent>
-          </Card>
-        </div>
-      </section>
-
-      {/* CTA Section */}
-      <section className="py-16 px-4 sm:px-6 lg:px-8 bg-white">
-        <div className="max-w-4xl mx-auto text-center">
-          <h2 className="text-3xl font-bold text-[#1E3A8A] mb-6">
-            Ready for Smooth, Hair-Free Skin?
-          </h2>
-          <p className="text-lg text-[#4B5563] mb-8">
-            Book a consultation with our experts to discuss the best treatment plan for you.
-          </p>
-          <Link to="/book-appointment">
-            <Button className="bg-[#1E3A8A] hover:bg-[#3B82F6] text-white font-semibold px-8 py-3 text-lg transition-all duration-300 hover:scale-105">
-              Book Appointment
-            </Button>
-          </Link>
-        </div>
-      </section>
-    </div>
-  );
+  return <TreatmentTemplate data={treatmentData} imageName="laser-hair-removal" />;
 };
 
 export default LaserHairRemovalPage;

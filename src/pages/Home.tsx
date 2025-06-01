@@ -82,16 +82,16 @@ const Home = () => {
               <CardContent className="p-8 text-center">
                 <img 
                   src={doctor1}
-                  alt="Dr. Varna, Dermatologist"
+                  alt="Dr. Anusha, Dermatologist"
                   className="w-32 h-32 rounded-full mx-auto mb-6 shadow-lg object-cover"
                   loading="lazy"
                 />
-                <h3 className="text-2xl font-bold text-black-text mb-2">Dr. Varna</h3>
+                <h3 className="text-2xl font-bold text-black-text mb-2">Dr. Anusha</h3>
                 <p className="text-accent font-semibold mb-4">
                   Dermatologist – Specializing in Skin, Hair & Laser Treatments
                 </p>
                 <p className="text-gray-text mb-6">
-                  With years of expertise, Dr. Varna offers advanced treatments for all skin and hair concerns.
+                  With years of expertise, Dr. Anusha offers advanced treatments for all skin and hair concerns.
                 </p>
                 <Link to="/about">
                   <Button variant="outline" className="hover:bg-primary hover:text-white border-primary text-primary transition-all duration-300">
@@ -105,16 +105,16 @@ const Home = () => {
               <CardContent className="p-8 text-center">
                 <img 
                   src={doctor1}
-                  alt="Dr. Anusha, Aesthetic Gynecologist"
+                  alt="Dr. Vijaya Lakshmi, Aesthetic Gynecologist"
                   className="w-32 h-32 rounded-full mx-auto mb-6 shadow-lg object-cover"
                   loading="lazy"
                 />
-                <h3 className="text-2xl font-bold text-black-text mb-2">Dr. Anusha</h3>
+                <h3 className="text-2xl font-bold text-black-text mb-2">Dr. Vijaya Lakshmi</h3>
                 <p className="text-accent font-semibold mb-4">
                   Aesthetic Gynecologist – Specializing in Feminine Wellness
                 </p>
                 <p className="text-gray-text mb-6">
-                  Dr. Anusha provides compassionate care for intimate wellness and rejuvenation.
+                  Dr. Vijaya Lakshmi provides compassionate care for intimate wellness and rejuvenation.
                 </p>
                 <Link to="/about">
                   <Button variant="outline" className="hover:bg-primary hover:text-white border-primary text-primary transition-all duration-300">
