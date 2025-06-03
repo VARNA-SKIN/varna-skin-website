@@ -43,6 +43,7 @@ import ScalpMicropigmentationPage from "./pages/treatments/ScalpMicropigmentatio
 // Placeholder component for remaining treatments
 import PlaceholderTreatment from "./components/PlaceholderTreatment";
 import { useEffect } from "react";
+import GrandOpeningPopup from "./components/GrandOpeningPopup";
 
 const queryClient = new QueryClient();
 
@@ -63,6 +64,7 @@ const App = () => (
       <BrowserRouter>
         <ScrollToTop />
         <div className="min-h-screen flex flex-col font-poppins">
+          <GrandOpeningPopup />
           <Navbar />
           <main className="flex-1">
             <Routes>
