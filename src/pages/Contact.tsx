@@ -19,13 +19,31 @@ const Contact = () => {
     }));
   };
 
-  const handleSubmit = () => {
-    console.log("Contact form submitted:", formData);
-    toast({
-      title: "Message Sent Successfully!",
-      description: "We'll get back to you within 24 hours.",
-    });
-    setFormData({ name: "", email: "", phone: "", message: "" });
+  const handleSubmit = async (e) => {
+    e.preventDefault();
+    const data = {
+      data: {
+        name: formData.name,
+        email: formData.email,
+        phone: formData.phone,
+        message: formData.message,
+      }
+    };
+    try {
+      const response = await fetch('https://sheetdb.io/api/v1/nntgcivymc6mo', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(data),
+      });
+      if (response.ok) {
+        toast({ title: "Message sent!", description: "We'll get back to you soon." });
+        setFormData({ name: '', email: '', phone: '', message: '' });
+      } else {
+        toast({ title: "Error", description: "Failed to send message.", variant: "destructive" });
+      }
+    } catch (error) {
+      toast({ title: "Error", description: "Failed to send message.", variant: "destructive" });
+    }
   };
 
   return (
@@ -56,8 +74,8 @@ const Contact = () => {
                     </CardTitle>
                   </CardHeader>
                   <CardContent>
-                    <p className="text-gray-700">+91 1234567890</p>
-                    <p className="text-sm text-gray-500">Available Monday - Saturday, 9:00 AM - 6:00 PM</p>
+                    <p className="text-gray-700">+91 8121862938</p>
+                    <p className="text-sm text-gray-500">Available Monday - Saturday, 10:00 AM - 6:00 PM</p>
                   </CardContent>
                 </Card>
 
@@ -173,7 +191,7 @@ const Contact = () => {
                   </div>
 
                   <Button 
-                    onClick={handleSubmit}
+                    onClick={(e) => handleSubmit(e)}
                     className="w-full bg-accent hover:bg-accent/90 text-white font-semibold py-3 text-lg"
                   >
                     Send Message

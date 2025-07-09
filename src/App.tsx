@@ -44,6 +44,8 @@ import ScalpMicropigmentationPage from "./pages/treatments/ScalpMicropigmentatio
 import PlaceholderTreatment from "./components/PlaceholderTreatment";
 import { useEffect } from "react";
 import GrandOpeningPopup from "./components/GrandOpeningPopup";
+import DrVijayalakshmi from "./pages/DrVijayalakshmi";
+import DrAnusha from "./pages/DrAnusha";
 
 const queryClient = new QueryClient();
 
@@ -70,10 +72,12 @@ const App = () => (
             <Routes>
               <Route path="/" element={<Home />} />
               <Route path="/about" element={<About />} />
+              <Route path="/about/dr-vijayalakshmi" element={<DrVijayalakshmi />} />
+              <Route path="/about/dr-anusha" element={<DrAnusha />} />
               <Route path="/specialities" element={<Specialities />} />
               <Route path="/blogs" element={<Blogs />} />
               <Route path="/blogs/:id" element={<BlogPost />} />
-              <Route path="/gallery" element={<Gallery />} />
+              {/* <Route path="/gallery" element={<Gallery />} /> */}
               <Route path="/contact" element={<Contact />} />
               <Route path="/book-appointment" element={<BookAppointment />} />
               

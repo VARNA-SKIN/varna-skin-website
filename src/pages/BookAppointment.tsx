@@ -1,4 +1,3 @@
-
 import { useState } from "react";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
@@ -65,10 +64,54 @@ const BookAppointment = () => {
   };
 
   const handleSubmit = () => {
-    console.log("Appointment booked:", formData);
+    // Basic validation
+    if (
+      !formData.name.trim() ||
+      !formData.email.trim() ||
+      !formData.phone.trim() ||
+      !formData.treatment.trim() ||
+      !formData.date.trim() ||
+      !formData.time.trim()
+    ) {
+      toast({
+        title: "Please fill all required fields.",
+        description: "All fields are mandatory to book an appointment.",
+        variant: "destructive",
+      });
+      return;
+    }
+
+    // Email format validation
+    const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    if (!emailRegex.test(formData.email)) {
+      toast({
+        title: "Invalid email address.",
+        description: "Please enter a valid email.",
+        variant: "destructive",
+      });
+      return;
+    }
+
+    // Phone format validation (10-15 digits, optional +)
+    const phoneRegex = /^\+?\d{10,15}$/;
+    if (!phoneRegex.test(formData.phone)) {
+      toast({
+        title: "Invalid phone number.",
+        description: "Please enter a valid phone number.",
+        variant: "destructive",
+      });
+      return;
+    }
+
+    // WhatsApp logic
+    const message = `Hello! \n\nI would like to book an appointment at Varna's Skin, Laser & Hair Transplant Clinic. Here are my details:\n\n• Full Name: ${formData.name}\n• Email Address: ${formData.email}\n• Contact Number: ${formData.phone}\n• Treatment Interested In: ${formData.treatment}\n• Preferred Date: ${formData.date}\n• Preferred Time: ${formData.time}\n\nPlease let me know if my preferred slot is available, or suggest an alternative. Thank you!`;
+    const encodedMessage = encodeURIComponent(message);
+    const clinicNumber = "918121862938";
+    const whatsappUrl = `https://wa.me/${clinicNumber}?text=${encodedMessage}`;
+    window.open(whatsappUrl, "_blank");
     toast({
-      title: "Appointment Booked Successfully!",
-      description: "We'll contact you soon to confirm your appointment details.",
+      title: "Appointment Booking via WhatsApp!",
+      description: "WhatsApp has opened with your appointment details. Please send the message to complete your booking.",
     });
     setFormData({
       name: "",

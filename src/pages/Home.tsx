@@ -55,7 +55,7 @@ const Home = () => {
       >
         <div className="max-w-4xl mx-auto text-center relative z-10 bg-white/70 rounded-2xl shadow-lg backdrop-blur-md p-8">
           <h1 className="text-4xl md:text-6xl font-bold text-primary mb-6 animate-fade-in">
-            Welcome to Dr. Varna's Skin, Hair & Laser Clinic
+            Welcome to Varna's Skin, Laser & Hair Transplant Clinic
           </h1>
           <p className="text-xl md:text-2xl text-accent mb-4 animate-fade-in font-semibold">
             Top Rated Skin, Hair, Laser & Aesthetic Gynecology Clinic
@@ -87,6 +87,7 @@ const Home = () => {
                   loading="lazy"
                 />
                 <h3 className="text-2xl font-bold text-black-text mb-2">Dr. Anusha</h3>
+                <p className="text-sm text-gray-text mb-2">M.B.B.S., M.D. (Dermatology)</p>
                 <p className="text-accent font-semibold mb-4">
                   Dermatologist – Specializing in Skin, Hair & Laser Treatments
                 </p>
@@ -110,6 +111,7 @@ const Home = () => {
                   loading="lazy"
                 />
                 <h3 className="text-2xl font-bold text-black-text mb-2">Dr. Vijaya Lakshmi</h3>
+                <p className="text-sm text-gray-text mb-2">M.B.B.S., D.G.O., FRM</p>
                 <p className="text-accent font-semibold mb-4">
                   Aesthetic Gynecologist – Specializing in Feminine Wellness
                 </p>

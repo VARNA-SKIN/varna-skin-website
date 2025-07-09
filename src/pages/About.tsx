@@ -1,5 +1,7 @@
 import { Card, CardContent } from "@/components/ui/card";
 import doctor1 from "../assets/images/doctor1.jpg";
+import { Link } from "react-router-dom";
+import { Button } from "@/components/ui/button";
 
 const About = () => {
   return (
@@ -38,6 +40,9 @@ const About = () => {
               <p className="text-gray-text leading-relaxed">
                 Dermatologist with a focus on skin, hair, and laser treatments. Dr. Anusha is dedicated to helping patients achieve flawless skin through personalized care and advanced technology. She specializes in cutting-edge laser treatments, aesthetic procedures, and comprehensive skin health management.
               </p>
+              <Link to="/about/dr-anusha">
+                <Button className="mt-4">Learn More</Button>
+              </Link>
             </div>
           </div>
 
@@ -57,6 +62,9 @@ const About = () => {
               <p className="text-gray-text leading-relaxed">
                 Aesthetic Gynecologist with a focus on feminine wellness. Dr. Vijaya Lakshmi combines expertise with compassion to provide safe, effective treatments for intimate concerns. She is committed to enhancing women's quality of life through innovative aesthetic gynecology procedures and holistic wellness approaches.
               </p>
+              <Link to="/about/dr-vijayalakshmi">
+                <Button className="mt-4">Learn More</Button>
+              </Link>
             </div>
           </div>
 

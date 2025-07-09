@@ -12,7 +12,6 @@ const Navbar = () => {
     { name: "About", path: "/about" },
     { name: "Specialities", path: "/specialities" },
     { name: "Blogs", path: "/blogs" },
-    { name: "Gallery", path: "/gallery" },
     { name: "Contact", path: "/contact" },
     { name: "Book Appointment", path: "/book-appointment" },
   ];
@@ -32,7 +31,7 @@ const Navbar = () => {
               loading="eager"
             />
             <div className="flex flex-col">
-              <span className="text-primary font-bold text-3xl font-[cursive] leading-6" style={{fontFamily: 'cursive, Poppins, sans-serif'}}>Dr. Varna</span>
+              <span className="text-primary font-bold text-3xl leading-6" style={{fontFamily: 'Dancing Script, cursive'}}>Dr.Anusha</span>
               <span className="text-white text-lg font-semibold underline decoration-primary decoration-2 mt-1">Dermatologist</span>
             </div>
           </Link>

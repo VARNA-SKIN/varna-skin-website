@@ -1,4 +1,3 @@
-
 import { useState } from "react";
 
 const Gallery = () => {
@@ -6,49 +5,34 @@ const Gallery = () => {
 
   const galleryImages = [
     {
-      src: "https://images.unsplash.com/photo-1649972904349-6e44c42644a7?w=400&h=300&fit=crop",
-      alt: "Skin Treatment Before/After",
-      category: "Skin Treatment"
+      src: "https://images.unsplash.com/photo-1519494026892-80bbd2d6fd07?auto=format&fit=crop&w=400&h=300",
+      alt: "Dermatology Laser Equipment",
+      category: "Laser Equipment"
     },
     {
-      src: "https://images.unsplash.com/photo-1465146344425-f00d5f5c8f07?w=400&h=300&fit=crop",
-      alt: "Laser Hair Removal Results",
-      category: "Hair Removal"
+      src: "https://images.unsplash.com/photo-1588776814546-ec7e5b1c8b1b?auto=format&fit=crop&w=400&h=300",
+      alt: "Dermatoscope for Skin Examination",
+      category: "Dermatoscope"
     },
     {
-      src: "https://images.unsplash.com/photo-1500375592092-40eb2168fd21?w=400&h=300&fit=crop",
-      alt: "Acne Treatment Results",
-      category: "Acne Treatment"
+      src: "https://images.unsplash.com/photo-1581093588401-22b8d33c1e7e?auto=format&fit=crop&w=400&h=300",
+      alt: "Microneedling Pen",
+      category: "Microneedling"
     },
     {
-      src: "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=400&h=300&fit=crop",
-      alt: "Anti-aging Treatment",
-      category: "Anti-aging"
+      src: "https://images.unsplash.com/photo-1519494080410-f9aa8f52f1e1?auto=format&fit=crop&w=400&h=300",
+      alt: "Laser Hair Removal Machine",
+      category: "Laser Hair Removal"
     },
     {
-      src: "https://images.unsplash.com/photo-1523712999610-f77fbcfc3843?w=400&h=300&fit=crop",
-      alt: "Hair Transplant Results",
-      category: "Hair Transplant"
+      src: "https://images.unsplash.com/photo-1588776814546-ec7e5b1c8b1b?auto=format&fit=crop&w=400&h=300",
+      alt: "Cryotherapy Device",
+      category: "Cryotherapy"
     },
     {
-      src: "https://images.unsplash.com/photo-1649972904349-6e44c42644a7?w=400&h=300&fit=crop",
-      alt: "Pigmentation Treatment",
-      category: "Pigmentation"
-    },
-    {
-      src: "https://images.unsplash.com/photo-1465146344425-f00d5f5c8f07?w=400&h=300&fit=crop",
-      alt: "Aesthetic Gynecology",
-      category: "Aesthetic Gynecology"
-    },
-    {
-      src: "https://images.unsplash.com/photo-1500375592092-40eb2168fd21?w=400&h=300&fit=crop",
-      alt: "Laser Toning Results",
-      category: "Laser Treatments"
-    },
-    {
-      src: "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=400&h=300&fit=crop",
-      alt: "Wrinkle Treatment",
-      category: "Wrinkle Treatment"
+      src: "https://images.unsplash.com/photo-1581093588401-22b8d33c1e7e?auto=format&fit=crop&w=400&h=300",
+      alt: "PRP Centrifuge",
+      category: "PRP Equipment"
     }
   ];
 
