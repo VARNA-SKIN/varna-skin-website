@@ -39,7 +39,7 @@ const DrAnusha: React.FC = () => {
         {/* Introduction */}
         <section className="bg-white p-8 rounded-lg shadow-sm mb-8">
           <Typography paragraph className="text-lg text-gray-800 leading-relaxed">
-            Dr. Anusha, M.B.B.S., M.D. (Dermatology), is a renowned dermatologist specializing in skin, hair, and laser treatments. With a passion for helping patients achieve healthy, radiant skin, she combines advanced technology with a personalized approach to care.
+            Dr. Anusha, M.B.B.S., M.D. (DVL),FAM, is a renowned dermatologist specializing in skin, hair, and laser treatments. With a passion for helping patients achieve healthy, radiant skin, she combines advanced technology with a personalized approach to care.
           </Typography>
           <Typography paragraph className="text-lg text-gray-800 leading-relaxed">
             With over a decade of experience, Dr. Anusha is known for her expertise in medical, surgical, and cosmetic dermatology. She is dedicated to providing safe, effective, and evidence-based treatments tailored to each patient's unique needs.

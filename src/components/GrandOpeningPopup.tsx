@@ -81,7 +81,7 @@ const GrandOpeningPopup: React.FC = () => {
         <div className="flex flex-col items-center text-center gap-2">
           <span className="uppercase text-xl font-bold tracking-widest text-[#F7931E] mb-1">Grand Opening on <br /> <span className="font-bold text-[#00BFA6]">July 27, 2025</span>!</span>
           <h2 className="text-2xl sm:text-3xl font-extrabold text-[#1E3A8A] mb-2" style={{textShadow: "0 2px 8px #fff8"}}>
-             Varna's Skin, Laser & Hair Transplant Clinic
+             Varna Skin, Laser & Hair Transplant Centre
           </h2>
           <p className="text-[#4F4F4F] font-medium mb-2">Join us for the grand launch of our state-of-the-art clinic, where beauty meets advanced dermatological care! Led by Dr. Anusha, our expert team offers transformative treatments for skin, laser, and hair transplant solutions tailored to your needs. Experience radiant skin and renewed confidence with our cutting-edge technology and personalized care.</p>
           {/* Address Section */}

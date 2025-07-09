@@ -10,7 +10,7 @@ const Navbar = () => {
   const navItems = [
     { name: "Home", path: "/" },
     { name: "About", path: "/about" },
-    { name: "Specialities", path: "/specialities" },
+    { name: "Procedures", path: "/specialities" },
     { name: "Blogs", path: "/blogs" },
     { name: "Contact", path: "/contact" },
     { name: "Book Appointment", path: "/book-appointment" },

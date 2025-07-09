@@ -36,7 +36,7 @@ const About = () => {
               />
             </div>
             <div className="w-full md:w-1/2">
-              <h3 className="text-2xl font-bold text-black-text mb-4">Dr. Anusha</h3>
+              <h3 className="text-2xl font-bold text-black-text mb-4">Dr. Anusha Nagral Reddy</h3>
               <p className="text-gray-text leading-relaxed">
                 Dermatologist with a focus on skin, hair, and laser treatments. Dr. Anusha is dedicated to helping patients achieve flawless skin through personalized care and advanced technology. She specializes in cutting-edge laser treatments, aesthetic procedures, and comprehensive skin health management.
               </p>

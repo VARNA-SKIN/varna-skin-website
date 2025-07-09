@@ -106,7 +106,7 @@ const BookAppointment = () => {
     // WhatsApp logic
     const message = `Hello! \n\nI would like to book an appointment at Varna's Skin, Laser & Hair Transplant Clinic. Here are my details:\n\n• Full Name: ${formData.name}\n• Email Address: ${formData.email}\n• Contact Number: ${formData.phone}\n• Treatment Interested In: ${formData.treatment}\n• Preferred Date: ${formData.date}\n• Preferred Time: ${formData.time}\n\nPlease let me know if my preferred slot is available, or suggest an alternative. Thank you!`;
     const encodedMessage = encodeURIComponent(message);
-    const clinicNumber = "918121862938";
+    const clinicNumber = "919876543210";
     const whatsappUrl = `https://wa.me/${clinicNumber}?text=${encodedMessage}`;
     window.open(whatsappUrl, "_blank");
     toast({

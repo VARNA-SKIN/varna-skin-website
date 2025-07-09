@@ -29,12 +29,12 @@ const Footer = () => {
                 <span className="text-white text-base font-semibold underline decoration-primary decoration-2 mt-1">Dermatologist</span>
               </div>
             </div>
-            <h3 className="text-xl font-bold mb-4 text-primary">Varna's Skin, Laser & Hair Transplant Clinic</h3>
+            <h3 className="text-xl font-bold mb-4 text-primary">Varna Skin, Laser & Hair Transplant Centre</h3>
             <p className="text-gray-300 mb-4">
               Expert Dermatology and Aesthetic Gynecology Care
             </p>
             <div className="space-y-2 text-gray-300">
-              <p>Phone: +91 8121862938</p>
+              <p>Phone: +91 9876543210</p>
               <p>Email: contact@varnaskin.com</p>
               <p>Address: 1st floor, above CumexDiagnostics, Palakottalu, Gayatrisestates, Kurnool - 518002</p>
             </div>

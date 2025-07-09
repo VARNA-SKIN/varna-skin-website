@@ -74,7 +74,7 @@ const Contact = () => {
                     </CardTitle>
                   </CardHeader>
                   <CardContent>
-                    <p className="text-gray-700">+91 8121862938</p>
+                    <p className="text-gray-700">+91 9876543210</p>
                     <p className="text-sm text-gray-500">Available Monday - Saturday, 10:00 AM - 6:00 PM</p>
                   </CardContent>
                 </Card>

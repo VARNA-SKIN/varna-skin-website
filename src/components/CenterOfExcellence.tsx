@@ -1,10 +1,10 @@
 import { Link } from "react-router-dom";
 import { Card, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
-import acneMainpage from "../assets/images/acne mainpage.jpg";
-import skinWhitening from "../assets/images/54275.jpg";
-import prp from "../assets/images/prp.jpg";
-import hairTransplant from "../assets/images/11672123.jpg";
+import acneMainpage from "../assets/images/image1.jpg";
+import skinWhitening from "../assets/images/image2.jpg";
+import prp from "../assets/images/image3.jpg";
+import hairTransplant from "../assets/images/image4.jpg";
 
 const CenterOfExcellence = () => {
   const excellenceTreatments = [
