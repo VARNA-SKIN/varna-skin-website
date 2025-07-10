@@ -34,6 +34,17 @@ const Specialities = () => {
           </Link>
         </div>
       </section>
+
+      {/* Internal Link to Contact Page */}
+      <section className="py-8 px-4 sm:px-6 lg:px-8 bg-white">
+        <div className="max-w-4xl mx-auto text-center">
+          <p>
+            <Link to="/contact" className="text-primary underline hover:text-accent text-lg">
+              Book an appointment or find our clinic location in Kurnool
+            </Link>
+          </p>
+        </div>
+      </section>
     </div>
   );
 };

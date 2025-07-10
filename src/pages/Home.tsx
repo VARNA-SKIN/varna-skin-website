@@ -298,6 +298,22 @@ const Home = () => {
           </Link>
         </div>
       </section>
+
+      {/* Internal Links for SEO */}
+      <section className="py-8 px-4 sm:px-6 lg:px-8 bg-white">
+        <div className="max-w-4xl mx-auto text-center">
+          <p className="mb-4">
+            <Link to="/specialities" className="text-primary underline hover:text-accent text-lg">
+              See all our dermatology services in Kurnool
+            </Link>
+          </p>
+          <p>
+            <Link to="/contact" className="text-primary underline hover:text-accent text-lg">
+              Find our location in Kurnool
+            </Link>
+          </p>
+        </div>
+      </section>
     </main>
   );
 };

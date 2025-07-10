@@ -2,6 +2,7 @@ import { useState } from "react";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { toast } from "@/hooks/use-toast";
+import { Link } from "react-router-dom";
 
 const Contact = () => {
   const [formData, setFormData] = useState({
@@ -200,6 +201,17 @@ const Contact = () => {
               </Card>
             </div>
           </div>
+        </div>
+      </section>
+
+      {/* Internal Link to Services Page */}
+      <section className="py-8 px-4 sm:px-6 lg:px-8 bg-white">
+        <div className="max-w-4xl mx-auto text-center">
+          <p>
+            <Link to="/specialities" className="text-primary underline hover:text-accent text-lg">
+              Explore our dermatology and hair transplant services
+            </Link>
+          </p>
         </div>
       </section>
     </main>
