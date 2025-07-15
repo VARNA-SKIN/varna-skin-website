@@ -79,7 +79,7 @@ const GrandOpeningPopup: React.FC = () => {
         </button>
         {/* Announcement Content */}
         <div className="flex flex-col items-center text-center gap-2">
-          <span className="uppercase text-xl font-bold tracking-widest text-[#F7931E] mb-1">Grand Opening on <br /> <span className="font-bold text-[#00BFA6]">July 27, 2025</span>!</span>
+          <span className="uppercase text-xl font-bold tracking-widest text-[#F7931E] mb-1">Grand Opening on <br /> <span className="font-bold text-[#00BFA6]">July 25, 2025</span>!</span>
           <h2 className="text-2xl sm:text-3xl font-extrabold text-[#1E3A8A] mb-2" style={{textShadow: "0 2px 8px #fff8"}}>
              Varna Skin, Laser & Hair Transplant Centre
           </h2>

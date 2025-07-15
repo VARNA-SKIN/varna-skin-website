@@ -1,40 +1,70 @@
 import { useState } from "react";
+import interior1 from '../assets/Gallery/interior1.jpg';
+import interior2 from '../assets/Gallery/interior2.jpg';
+import interior3 from '../assets/Gallery/interior3.jpg';
+import interior4 from '../assets/Gallery/interior4.jpg';
+import cellinaPR from '../assets/Device images/Cellina PR.png';
+import magicPulse from '../assets/Device images/Magic Pulse.png';
+import polylase from '../assets/Device images/Polylase.png';
+import milesmanCompact from '../assets/Device images/Milesman Compact.png';
+import biAixs from '../assets/Device images/BiAixs.png';
+import blauman from '../assets/Device images/Blauman.png';
+import utims from '../assets/Device images/UTIMS.png';
+import exofacial from '../assets/Device images/Exofacial.png';
+import laserToning from '../assets/Before & After/Bi Axis Before After/Laser Toning.png';
+import nevus from '../assets/Before & After/Bi Axis Before After/Nevus.png';
+import frecklesPigmentation from '../assets/Before & After/Bi Axis Before After/Freckles with pigmentation.png';
+import pigmentation from '../assets/Before & After/Bi Axis Before After/Pigmentation.png';
+import nevusOta from '../assets/Before & After/Bi Axis Before After/Nevus of Ota.png';
+import tattooRemoval1 from '../assets/Before & After/Bi Axis Before After/tattoo removal.png';
+import tattooRemoval2 from '../assets/Before & After/Bi Axis Before After/tattoo removal(4).png';
+import tattooRemoval3 from '../assets/Before & After/Bi Axis Before After/Tattoo removal(2).png';
+import acneScarsPR from '../assets/Before & After/Cellina PR Before After/Acne Scars.png';
+import subcisionRF from '../assets/Before & After/Cellina PR Before After/Subcision RF with Nano Fat.jpg';
+import acneScarsJPG from '../assets/Before & After/Cellina PR Before After/Acne Scars.jpg';
+import exofacial1 from '../assets/Before & After/Exofacial Before After/Exofacial Poster-01.png';
+import exofacial2 from '../assets/Before & After/Exofacial Before After/Exofacial Poster-02.png';
+import exofacial3 from '../assets/Before & After/Exofacial Before After/Exofacial Poster-03.png';
+import exofacial4 from '../assets/Before & After/Exofacial Before After/Exofacial Poster-04.png';
+
+const clinicPhotos = [
+  { src: interior1, alt: "Clinic Interior 1" },
+  { src: interior2, alt: "Clinic Interior 2" },
+  { src: interior3, alt: "Clinic Interior 3" },
+  { src: interior4, alt: "Clinic Interior 4" }
+];
+
+const laserEquipment = [
+  { src: cellinaPR, alt: "Cellina PR Laser Equipment", description: "Used for microneedling and skin rejuvenation treatments." },
+  { src: magicPulse, alt: "Magic Pulse Laser Equipment", description: "Effective for laser hair removal and pigmentation treatments." },
+  { src: polylase, alt: "Polylase Laser Equipment", description: "Advanced laser for hair removal and vascular lesions." },
+  { src: milesmanCompact, alt: "Milesman Compact Laser Equipment", description: "High-power diode laser for permanent hair reduction." },
+  { src: biAixs, alt: "BiAixs Laser Equipment", description: "Used for fractional CO2 laser resurfacing and scar revision." },
+  { src: blauman, alt: "Blauman Laser Equipment", description: "Specialized for tattoo removal and pigmentation." },
+  { src: utims, alt: "UTIMS Laser Equipment", description: "Ultrasound-based device for non-surgical skin tightening." },
+  { src: exofacial, alt: "Exofacial Laser Equipment", description: "Hydrafacial and deep skin cleansing treatments." }
+];
+
+const beforeAfterImages = [
+  { src: laserToning, label: "Laser Toning - Bi Axis" },
+  { src: nevus, label: "Nevus - Bi Axis" },
+  { src: frecklesPigmentation, label: "Freckles & Pigmentation - Bi Axis" },
+  { src: pigmentation, label: "Pigmentation - Bi Axis" },
+  { src: nevusOta, label: "Nevus of Ota - Bi Axis" },
+  { src: tattooRemoval1, label: "Tattoo Removal - Bi Axis" },
+  { src: tattooRemoval2, label: "Tattoo Removal 2 - Bi Axis" },
+  { src: tattooRemoval3, label: "Tattoo Removal 3 - Bi Axis" },
+  { src: acneScarsPR, label: "Acne Scars - Cellina PR" },
+  { src: subcisionRF, label: "Subcision RF with Nano Fat - Cellina PR" },
+  { src: acneScarsJPG, label: "Acne Scars (JPG) - Cellina PR" },
+  { src: exofacial1, label: "Exofacial Result 1" },
+  { src: exofacial2, label: "Exofacial Result 2" },
+  { src: exofacial3, label: "Exofacial Result 3" },
+  { src: exofacial4, label: "Exofacial Result 4" },
+];
 
 const Gallery = () => {
   const [selectedImage, setSelectedImage] = useState<string | null>(null);
-
-  const galleryImages = [
-    {
-      src: "https://images.unsplash.com/photo-1519494026892-80bbd2d6fd07?auto=format&fit=crop&w=400&h=300",
-      alt: "Dermatology Laser Equipment",
-      category: "Laser Equipment"
-    },
-    {
-      src: "https://images.unsplash.com/photo-1588776814546-ec7e5b1c8b1b?auto=format&fit=crop&w=400&h=300",
-      alt: "Dermatoscope for Skin Examination",
-      category: "Dermatoscope"
-    },
-    {
-      src: "https://images.unsplash.com/photo-1581093588401-22b8d33c1e7e?auto=format&fit=crop&w=400&h=300",
-      alt: "Microneedling Pen",
-      category: "Microneedling"
-    },
-    {
-      src: "https://images.unsplash.com/photo-1519494080410-f9aa8f52f1e1?auto=format&fit=crop&w=400&h=300",
-      alt: "Laser Hair Removal Machine",
-      category: "Laser Hair Removal"
-    },
-    {
-      src: "https://images.unsplash.com/photo-1588776814546-ec7e5b1c8b1b?auto=format&fit=crop&w=400&h=300",
-      alt: "Cryotherapy Device",
-      category: "Cryotherapy"
-    },
-    {
-      src: "https://images.unsplash.com/photo-1581093588401-22b8d33c1e7e?auto=format&fit=crop&w=400&h=300",
-      alt: "PRP Centrifuge",
-      category: "PRP Equipment"
-    }
-  ];
 
   const openLightbox = (imageSrc: string) => {
     setSelectedImage(imageSrc);
@@ -51,17 +81,18 @@ const Gallery = () => {
         <div className="max-w-7xl mx-auto text-center">
           <h1 className="text-4xl md:text-5xl font-bold text-primary mb-4">Gallery</h1>
           <p className="text-lg text-gray-700">
-            Witness the transformative results of our treatments
+            Witness the transformative results of our treatments and see our advanced laser equipment.
           </p>
         </div>
       </section>
 
-      {/* Photo Gallery */}
-      <section className="py-16 px-4 sm:px-6 lg:px-8 bg-white">
+      {/* Clinic Photos Section */}
+      <section className="py-12 px-4 sm:px-6 lg:px-8 bg-white">
         <div className="max-w-7xl mx-auto">
+          <h2 className="text-2xl font-bold text-primary mb-8">Clinic Photos</h2>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-            {galleryImages.map((image, index) => (
-              <div 
+            {clinicPhotos.map((image, index) => (
+              <div
                 key={index}
                 className="relative group cursor-pointer overflow-hidden rounded-lg shadow-md hover:shadow-xl transition-shadow duration-300"
                 onClick={() => openLightbox(image.src)}
@@ -73,7 +104,66 @@ const Gallery = () => {
                 />
                 <div className="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-40 transition-opacity duration-300 flex items-center justify-center">
                   <div className="text-white opacity-0 group-hover:opacity-100 transition-opacity duration-300 text-center">
-                    <p className="text-lg font-semibold">{image.category}</p>
+                    <p className="text-lg font-semibold">Clinic Photo</p>
+                    <p className="text-sm">Click to view</p>
+                  </div>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Laser Equipment Section */}
+      <section className="py-12 px-4 sm:px-6 lg:px-8 bg-gray-50">
+        <div className="max-w-7xl mx-auto">
+          <h2 className="text-2xl font-bold text-primary mb-8">Laser Equipment</h2>
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+            {laserEquipment.map((image, index) => (
+              <div
+                key={index}
+                className="relative group cursor-pointer overflow-hidden rounded-lg shadow-md hover:shadow-xl transition-shadow duration-300"
+                onClick={() => openLightbox(image.src)}
+              >
+                <img
+                  src={image.src}
+                  alt={image.alt}
+                  className="w-full h-64 object-cover group-hover:scale-105 transition-transform duration-300"
+                />
+                <div className="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-40 transition-opacity duration-300 flex items-center justify-center">
+                  <div className="text-white opacity-0 group-hover:opacity-100 transition-opacity duration-300 text-center">
+                    <p className="text-lg font-semibold">{image.alt}</p>
+                    <p className="text-sm">Click to view</p>
+                  </div>
+                </div>
+                <div className="p-4 bg-white text-gray-700 text-sm text-center">
+                  {image.description}
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Before & After Section */}
+      <section className="py-12 px-4 sm:px-6 lg:px-8 bg-white">
+        <div className="max-w-7xl mx-auto">
+          <h2 className="text-2xl font-bold text-primary mb-8">Before & After Results</h2>
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+            {beforeAfterImages.map((image, index) => (
+              <div
+                key={index}
+                className="relative group cursor-pointer overflow-hidden rounded-lg shadow-md hover:shadow-xl transition-shadow duration-300"
+                onClick={() => openLightbox(image.src)}
+              >
+                <img
+                  src={image.src}
+                  alt={image.label}
+                  className="w-full h-64 object-cover group-hover:scale-105 transition-transform duration-300"
+                />
+                <div className="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-40 transition-opacity duration-300 flex items-center justify-center">
+                  <div className="text-white opacity-0 group-hover:opacity-100 transition-opacity duration-300 text-center">
+                    <p className="text-lg font-semibold">{image.label}</p>
                     <p className="text-sm">Click to view</p>
                   </div>
                 </div>
@@ -85,7 +175,7 @@ const Gallery = () => {
 
       {/* Lightbox */}
       {selectedImage && (
-        <div 
+        <div
           className="fixed inset-0 bg-black bg-opacity-75 z-50 flex items-center justify-center p-4"
           onClick={closeLightbox}
         >
@@ -93,7 +183,7 @@ const Gallery = () => {
             <img
               src={selectedImage}
               alt="Gallery image"
-              className="max-w-full max-h-full object-contain"
+              className="max-w-[90vw] max-h-[90vh] w-auto h-auto object-contain"
             />
             <button
               onClick={closeLightbox}

@@ -17,6 +17,10 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://www.varnaskin.com/gallery</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://www.varnaskin.com/contact</loc>
     <priority>0.7</priority>
   </url>

@@ -9,7 +9,7 @@ import Home from "./pages/Home";
 import About from "./pages/About";
 import Specialities from "./pages/Specialities";
 import Blogs from "./pages/Blogs";
-import BlogPost from "./pages/BlogPost";
+import BlogPost from "./pages/BlogPost"; 
 import Gallery from "./pages/Gallery";
 import Contact from "./pages/Contact";
 import BookAppointment from "./pages/BookAppointment";
@@ -77,7 +77,7 @@ const App = () => (
               <Route path="/specialities" element={<Specialities />} />
               <Route path="/blogs" element={<Blogs />} />
               <Route path="/blogs/:id" element={<BlogPost />} />
-              {/* <Route path="/gallery" element={<Gallery />} /> */}
+              <Route path="/gallery" element={<Gallery />} />
               <Route path="/contact" element={<Contact />} />
               <Route path="/book-appointment" element={<BookAppointment />} />
               
