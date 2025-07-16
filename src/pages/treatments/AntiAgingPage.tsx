@@ -3,7 +3,7 @@ import TreatmentTemplate from "@/components/TreatmentTemplate";
 const AntiAgingPage = () => {
   const treatmentData = {
     title: "Anti-Aging ",
-    introduction: "Welcome to Dr. Varna's Skin, Hair & Laser Clinic, your premier destination for reclaiming youthful, radiant skin. Led by the esteemed Dr. Anusha, our clinic specializes in advanced anti-aging treatments designed to reduce wrinkles, restore firmness, and enhance your natural glow. With a commitment to cutting-edge technology and personalized care, we offer transformative solutions for those seeking to combat the signs of aging and embrace timeless beauty.",
+    introduction: "Welcome to Varna Skin, Laser & Hair Transplant Centre, your premier destination for reclaiming youthful, radiant skin. Led by the esteemed Dr. Anusha, our clinic specializes in advanced anti-aging treatments designed to reduce wrinkles, restore firmness, and enhance your natural glow. With a commitment to cutting-edge technology and personalized care, we offer transformative solutions for those seeking to combat the signs of aging and embrace timeless beauty.",
     whyChoose: [
       {
         title: "Expertise That Matters",

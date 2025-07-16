@@ -20,7 +20,7 @@ const DrVijayalakshmi: React.FC = () => {
               }
             }}
           >
-            About Dr. E. Vijayalakshmi
+            About Dr. E. Vijayalaxmi
           </Typography>
           <Typography 
             variant="h5" 
@@ -40,7 +40,7 @@ const DrVijayalakshmi: React.FC = () => {
         {/* Introduction */}
         <section className="bg-white p-8 rounded-lg shadow-sm mb-8">
           <Typography paragraph className="text-lg text-gray-800 leading-relaxed">
-            Dr. E. Vijayalakshmi, M.B.B.S., D.G.O., FRM, is a distinguished consultant in Obstetrics and Gynecology, with advanced training and specialization in Reproductive Medicine, Aesthetic Gynecology, and Laparoscopic Surgery. Her reputation is built on clinical excellence, ethical practice, and patient-centered care.
+            Dr. E. Vijayalaxmi, M.B.B.S., D.G.O., FRM, is a distinguished consultant in Obstetrics and Gynecology, with advanced training and specialization in Reproductive Medicine, Aesthetic Gynecology, and Laparoscopic Surgery. Her reputation is built on clinical excellence, ethical practice, and patient-centered care.
           </Typography>
           <Typography paragraph className="text-lg text-gray-800 leading-relaxed">
             With a deep commitment to women's health and over 15 years of medical experience, Dr. Vijayalakshmi brings together traditional values and cutting-edge medical science to offer holistic solutions tailored for each woman at every stage of life.
@@ -54,7 +54,7 @@ const DrVijayalakshmi: React.FC = () => {
         <section className="bg-white p-8 rounded-lg shadow-sm mb-8">
           <h2 className="text-3xl font-bold text-primary mb-6">🌸 Academic Excellence & Fellowships</h2>
           <Typography paragraph className="text-lg text-gray-800 leading-relaxed">
-            Dr. Vijayalakshmi's educational path is marked by continuous learning and specialized training. Her qualifications include:
+            Dr. Vijayalaxmi's educational path is marked by continuous learning and specialized training. Her qualifications include:
           </Typography>
           <ul className="list-disc list-inside text-lg text-gray-800 space-y-2">
             <li>M.B.B.S. – Bachelor of Medicine and Bachelor of Surgery</li>
@@ -72,13 +72,13 @@ const DrVijayalakshmi: React.FC = () => {
         <section className="bg-white p-8 rounded-lg shadow-sm mb-8">
             <h2 className="text-3xl font-bold text-primary mb-6">🌟 Clinical Specialties</h2>
             <Typography paragraph className="text-lg text-gray-800 leading-relaxed">
-                Dr. Vijayalakshmi's practice spans a wide spectrum of women's health services:
+                Dr. Vijayalaxmi's practice spans a wide spectrum of women's health services:
             </Typography>
             
             <div className="space-y-8 mt-6">
                 <div>
                     <h3 className="text-2xl font-semibold text-gray-800 mb-2">✅ Reproductive Medicine & Fertility Care</h3>
-                    <Typography paragraph className="text-lg text-gray-700 leading-relaxed">From couples facing infertility to those seeking advanced ART (Assisted Reproductive Technology), Dr. Vijayalakshmi provides:</Typography>
+                    <Typography paragraph className="text-lg text-gray-700 leading-relaxed">From couples facing infertility to those seeking advanced ART (Assisted Reproductive Technology), Dr. Vijayalaxmi provides:</Typography>
                     <ul className="list-disc list-inside text-lg text-gray-700 space-y-1">
                       <li>Fertility consultations and investigations</li>
                       <li>Ovulation induction and follicular studies</li>
@@ -99,7 +99,7 @@ const DrVijayalakshmi: React.FC = () => {
                 </div>
                 <div>
                     <h3 className="text-2xl font-semibold text-gray-800 mb-2">✅ Minimally Invasive Laparoscopic Surgery</h3>
-                    <Typography paragraph className="text-lg text-gray-700 leading-relaxed">A master in keyhole surgical techniques, Dr. Vijayalakshmi performs:</Typography>
+                    <Typography paragraph className="text-lg text-gray-700 leading-relaxed">A master in keyhole surgical techniques, Dr. Vijayalaxmi performs:</Typography>
                     <ul className="list-disc list-inside text-lg text-gray-700 space-y-1">
                       <li>Laparoscopic hysterectomy</li>
                       <li>Ovarian cyst removal</li>
@@ -110,7 +110,7 @@ const DrVijayalakshmi: React.FC = () => {
                 </div>
                 <div>
                     <h3 className="text-2xl font-semibold text-gray-800 mb-2">✅ Obstetric Care & High-Risk Pregnancy Management</h3>
-                    <Typography paragraph className="text-lg text-gray-700 leading-relaxed">Whether it's a joyful first pregnancy or a medically complex case, Dr. Vijayalakshmi provides:</Typography>
+                    <Typography paragraph className="text-lg text-gray-700 leading-relaxed">Whether it's a joyful first pregnancy or a medically complex case, Dr. Vijayalaxmi provides:</Typography>
                     <ul className="list-disc list-inside text-lg text-gray-700 space-y-1">
                       <li>Antenatal care and nutrition planning</li>
                       <li>Safe and monitored labor and delivery</li>
@@ -129,7 +129,7 @@ const DrVijayalakshmi: React.FC = () => {
               "Every woman deserves to feel heard, respected, and cared for. My goal is to provide not just treatment, but trust — where science meets sensitivity."
             </blockquote>
             <Typography paragraph className="text-lg text-gray-800 leading-relaxed">
-              Dr. Vijayalakshmi is known for her empathetic bedside manner, detailed consultations, and transparent communication. She believes in building lasting doctor-patient relationships rooted in compassion, dignity, and mutual respect.
+              Dr. Vijayalaxmi is known for her empathetic bedside manner, detailed consultations, and transparent communication. She believes in building lasting doctor-patient relationships rooted in compassion, dignity, and mutual respect.
             </Typography>
         </section>
 
@@ -137,7 +137,7 @@ const DrVijayalakshmi: React.FC = () => {
         <section className="bg-white p-8 rounded-lg shadow-sm mb-8">
             <h2 className="text-3xl font-bold text-primary mb-6">🏥 Practice Vision</h2>
             <Typography paragraph className="text-lg text-gray-800 leading-relaxed">
-              Dr. Vijayalakshmi envisions a future where women can seek specialized medical care without stigma or hesitation. She is dedicated to:
+              Dr. Vijayalaxmi envisions a future where women can seek specialized medical care without stigma or hesitation. She is dedicated to:
             </Typography>
             <ul className="space-y-2">
                 <li className="flex items-start">
@@ -155,7 +155,7 @@ const DrVijayalakshmi: React.FC = () => {
             </ul>
             <h3 className="text-2xl font-semibold text-gray-800 mt-6 mb-2">Our Vision for the Future</h3>
             <Typography paragraph className="text-lg text-gray-800 leading-relaxed">
-            Dr. Vijayalakshmi envisions a future where advanced women's healthcare is accessible, stigma-free, and personalized. Through continuous learning and patient feedback, she aims to build a healthcare ecosystem where every woman feels safe, confident, and informed about her health.
+            Dr. Vijayalaxmi envisions a future where advanced women's healthcare is accessible, stigma-free, and personalized. Through continuous learning and patient feedback, she aims to build a healthcare ecosystem where every woman feels safe, confident, and informed about her health.
             </Typography>
         </section>
         

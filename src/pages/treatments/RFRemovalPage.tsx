@@ -3,7 +3,7 @@ import TreatmentTemplate from "@/components/TreatmentTemplate";
 const RFRemovalPage = () => {
   const treatmentData = {
     title: "Corn/Wart/Skin Tag Removal by RF",
-    introduction: "Welcome to Dr. Varna's Skin, Hair & Laser Clinic, your trusted partner in achieving smooth, flawless skin. Led by the esteemed Dr. Anusha, our clinic specializes in advanced radiofrequency (RF) treatments for the safe and effective removal of corns, warts, and skin tags. With a focus on cutting-edge technology and a commitment to exceptional results, we offer hope and confidence to those seeking to address these common skin imperfections.",
+    introduction: "Welcome to Varna Skin, Laser & Hair Transplant Centre, your trusted partner in achieving smooth, flawless skin. Led by the esteemed Dr. Anusha, our clinic specializes in advanced radiofrequency (RF) treatments for the safe and effective removal of corns, warts, and skin tags. With a focus on cutting-edge technology and a commitment to exceptional results, we offer hope and confidence to those seeking to address these common skin imperfections.",
     whyChoose: [
       {
         title: "Expertise That Matters",

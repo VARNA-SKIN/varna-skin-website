@@ -39,6 +39,9 @@ import PRPPage from "./pages/treatments/PRPPage";
 import NailSurgeryPage from "./pages/treatments/NailSurgeryPage";
 import HairTransplantationPage from "./pages/treatments/HairTransplantationPage";
 import ScalpMicropigmentationPage from "./pages/treatments/ScalpMicropigmentationPage";
+import AestheticGynecologyPage from "./pages/treatments/AestheticGynecologyPage";
+import FeminineWellnessPage from "./pages/treatments/FeminineWellnessPage";
+import VaginalRejuvenationPage from "./pages/treatments/VaginalRejuvenationPage";
 
 // Placeholder component for remaining treatments
 import PlaceholderTreatment from "./components/PlaceholderTreatment";
@@ -108,9 +111,9 @@ const App = () => (
               
               {/* Placeholder routes for remaining treatments */}
               <Route path="/treatments/laser-toning" element={<PlaceholderTreatment title="Laser Toning (Hollywood Facial)" />} />
-              <Route path="/treatments/aesthetic-gynecology" element={<PlaceholderTreatment title="Aesthetic Gynecology" />} />
-              <Route path="/treatments/vaginal-rejuvenation" element={<PlaceholderTreatment title="Vaginal Rejuvenation" />} />
-              <Route path="/treatments/feminine-wellness" element={<PlaceholderTreatment title="Feminine Wellness" />} />
+              <Route path="/treatments/aesthetic-gynecology" element={<AestheticGynecologyPage />} />
+              <Route path="/treatments/vaginal-rejuvenation" element={<VaginalRejuvenationPage />} />
+              <Route path="/treatments/feminine-wellness" element={<FeminineWellnessPage />} />
               
               <Route path="*" element={<NotFound />} />
             </Routes>

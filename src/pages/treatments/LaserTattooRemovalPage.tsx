@@ -3,7 +3,7 @@ import TreatmentTemplate from "@/components/TreatmentTemplate";
 const LaserTattooRemovalPage = () => {
   const treatmentData = {
     title: "Laser Tattoo Removal",
-    introduction: "Welcome to Dr. Varna's Skin, Hair & Laser Clinic, your trusted destination for safe and effective tattoo removal. Led by the esteemed Dr. Anusha, our clinic specializes in advanced laser tattoo removal, offering a transformative solution for those seeking to erase unwanted tattoos. With a commitment to cutting-edge technology and personalized care, we provide hope and confidence to patients looking to reclaim their skin's natural appearance.",
+    introduction: "Welcome to Varna Skin, Laser & Hair Transplant Centre, your trusted destination for safe and effective tattoo removal. Led by the esteemed Dr. Anusha, our clinic specializes in advanced laser tattoo removal, offering a transformative solution for those seeking to erase unwanted tattoos. With a commitment to cutting-edge technology and personalized care, we provide hope and confidence to patients looking to reclaim their skin's natural appearance.",
     whyChoose: [
       {
         title: "Expertise That Matters",

@@ -3,7 +3,7 @@ import TreatmentTemplate from "@/components/TreatmentTemplate";
 const PRPPage = () => {
   const treatmentData = {
     title: "PRP for Face and Hair",
-    introduction: "Welcome to Dr. Varna's Skin, Hair & Laser Clinic, your trusted destination for revitalizing your skin and hair with advanced regenerative treatments. Led by the esteemed Dr. Anusha, our clinic specializes in Platelet-Rich Plasma (PRP) therapy, a natural, cutting-edge solution for facial rejuvenation and hair restoration. With a commitment to innovative technology and personalized care, we offer transformative results for those seeking radiant skin and thicker, healthier hair.",
+    introduction: "Welcome to Varna Skin, Laser & Hair Transplant Centre, your trusted destination for revitalizing your skin and hair with advanced regenerative treatments. Led by the esteemed Dr. Anusha, our clinic specializes in Platelet-Rich Plasma (PRP) therapy, a natural, cutting-edge solution for facial rejuvenation and hair restoration. With a commitment to innovative technology and personalized care, we offer transformative results for those seeking radiant skin and thicker, healthier hair.",
     whyChoose: [
       {
         title: "Expertise That Matters",

@@ -3,7 +3,7 @@ import TreatmentTemplate from "@/components/TreatmentTemplate";
 const ChemicalPeelPage = () => {
   const treatmentData = {
     title: "Chemical Peel",
-    introduction: "Welcome to Dr. Varna's Skin, Hair & Laser Clinic, your trusted destination for achieving smooth, radiant skin. Led by the esteemed Dr. Anusha, our clinic specializes in advanced chemical peel treatments to address acne, pigmentation, fine lines, and uneven texture. With a commitment to cutting-edge technology and personalized care, we offer transformative solutions to help you uncover a revitalized, youthful complexion.",
+    introduction: "Welcome to Varna Skin, Laser & Hair Transplant Centre, your trusted destination for achieving smooth, radiant skin. Led by the esteemed Dr. Anusha, our clinic specializes in advanced chemical peel treatments to address acne, pigmentation, fine lines, and uneven texture. With a commitment to cutting-edge technology and personalized care, we offer transformative solutions to help you uncover a revitalized, youthful complexion.",
     whyChoose: [
       {
         title: "Expertise That Matters",

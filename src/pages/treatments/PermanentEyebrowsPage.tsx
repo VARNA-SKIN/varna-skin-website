@@ -3,7 +3,7 @@ import TreatmentTemplate from "@/components/TreatmentTemplate";
 const PermanentEyebrowsPage = () => {
   const treatmentData = {
     title: "Permanent Eyebrows",
-    introduction: "Welcome to Dr. Varna's Skin, Hair & Laser Clinic, your trusted destination for enhancing your natural beauty with flawless, permanent eyebrows. Led by the esteemed Dr. Anusha, our clinic specializes in advanced permanent eyebrow techniques, including microblading, micropigmentation, and nano brows, to create perfectly shaped, natural-looking brows. With a commitment to cutting-edge technology and personalized care, we offer transformative solutions for those seeking to redefine their brows and elevate their facial aesthetics.",
+    introduction: "Welcome to Varna Skin, Laser & Hair Transplant Centre, your trusted destination for enhancing your natural beauty with flawless, permanent eyebrows. Led by the esteemed Dr. Anusha, our clinic specializes in advanced permanent eyebrow techniques, including microblading, micropigmentation, and nano brows, to create perfectly shaped, natural-looking brows. With a commitment to cutting-edge technology and personalized care, we offer transformative solutions for those seeking to redefine their brows and elevate their facial aesthetics.",
     whyChoose: [
       {
         title: "Expertise That Matters",

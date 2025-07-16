@@ -81,6 +81,17 @@ const BookAppointment = () => {
       return;
     }
 
+    // Name validation: at least 3 characters, only letters and spaces
+    const nameRegex = /^[A-Za-z\s]{3,}$/;
+    if (!nameRegex.test(formData.name.trim())) {
+      toast({
+        title: "Invalid name.",
+        description: "Please enter a valid name (letters and spaces only, at least 3 characters).",
+        variant: "destructive",
+      });
+      return;
+    }
+
     // Email format validation
     const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
     if (!emailRegex.test(formData.email)) {

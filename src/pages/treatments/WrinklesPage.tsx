@@ -3,7 +3,7 @@ import TreatmentTemplate from "@/components/TreatmentTemplate";
 const WrinklesPage = () => {
   const treatmentData = {
     title: "Wrinkles Reduction",
-    introduction: "Welcome to Dr. Varna's Skin, Hair & Laser Clinic, your trusted destination for achieving youthful, radiant skin. Led by the esteemed Dr. Anusha, our clinic specializes in advanced wrinkle treatments to smooth fine lines and restore skin vitality. With a commitment to cutting-edge technology and personalized care, we offer transformative solutions for those seeking to reduce the signs of aging and regain confidence in their appearance.",
+    introduction: "Welcome to Varna Skin, Laser & Hair Transplant Centre, your trusted destination for achieving youthful, radiant skin. Led by the esteemed Dr. Anusha, our clinic specializes in advanced wrinkle treatments to smooth fine lines and restore skin vitality. With a commitment to cutting-edge technology and personalized care, we offer transformative solutions for those seeking to reduce the signs of aging and regain confidence in their appearance.",
     whyChoose: [
       {
         title: "Expertise That Matters",

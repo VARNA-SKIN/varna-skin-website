@@ -27,6 +27,9 @@ import prpImg from "../assets/images/PRP For Face And Hair.jpeg";
 import nailSurgeryImg from "../assets/images/Nail Surgery.jpeg";
 import hairTransplantationImg from "../assets/images/Hair Transplantation.jpg";
 import scalpMicropigmentationImg from "../assets/images/Scalp Micropigmentation.jpg";
+import vaginalRejuvenationImg from "../assets/images/Vaginal-Rejuvenation.jpg";
+import feminineWellnessImg from "../assets/images/femininewellness.jpeg";
+import blog1 from "../assets/images/blog1.jpeg";
 
 const SpecialitiesEnhanced = () => {
   const [searchTerm, setSearchTerm] = useState("");
@@ -170,19 +173,22 @@ const SpecialitiesEnhanced = () => {
       name: "Aesthetic Gynecology",
       description: "Enhance intimate wellness with personalized treatments.",
       path: "/treatments/aesthetic-gynecology",
-      category: "gynecology"
+      category: "gynecology",
+      image: blog1
     },
     {
       name: "Vaginal Rejuvenation",
       description: "Improve tone and comfort with laser and RF therapies.",
       path: "/treatments/vaginal-rejuvenation",
-      category: "gynecology"
+      category: "gynecology",
+      image: vaginalRejuvenationImg
     },
     {
       name: "Feminine Wellness",
       description: "Support your feminine health with holistic treatments.",
       path: "/treatments/feminine-wellness",
-      category: "gynecology"
+      category: "gynecology",
+      image: feminineWellnessImg
     },
     {
       name: "PRP for Face and Hair",

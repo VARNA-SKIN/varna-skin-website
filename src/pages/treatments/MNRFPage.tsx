@@ -3,7 +3,7 @@ import TreatmentTemplate from "@/components/TreatmentTemplate";
 const MNRFPage = () => {
   const treatmentData = {
     title: "Microneedling Radiofrequency (MNRF)",
-    introduction: "Welcome to Dr. Varna's Skin, Hair & Laser Clinic, your trusted destination for radiant, rejuvenated skin. Led by the esteemed Dr. Anusha, our clinic specializes in Microneedling Radiofrequency (MNRF) treatment, a cutting-edge procedure to address acne scars, wrinkles, stretch marks, and more. With a commitment to advanced technology and personalized care, we offer transformative results for those seeking smoother, firmer, and youthful skin.",
+    introduction: "Welcome to Varna Skin, Laser & Hair Transplant Centre, your trusted destination for radiant, rejuvenated skin. Led by the esteemed Dr. Anusha, our clinic specializes in Microneedling Radiofrequency (MNRF) treatment, a cutting-edge procedure to address acne scars, wrinkles, stretch marks, and more. With a commitment to advanced technology and personalized care, we offer transformative results for those seeking smoother, firmer, and youthful skin.",
     whyChoose: [
       {
         title: "Expertise That Matters",

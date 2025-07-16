@@ -57,7 +57,7 @@ const TreatmentTemplate = ({ data, imageName }: TreatmentTemplateProps) => {
         <Link to="/specialities">
           <Button variant="outline" className="flex items-center gap-2 w-full justify-center">
             <ArrowLeft className="h-4 w-4" />
-            Back to Specialities
+            Back to Procedures
           </Button>
         </Link>
       </div>
@@ -84,7 +84,7 @@ const TreatmentTemplate = ({ data, imageName }: TreatmentTemplateProps) => {
       <section className="py-8 px-4 sm:px-6 lg:px-8 bg-secondary">
         <div className="max-w-7xl mx-auto">
           <h2 className="text-3xl font-bold text-[#1E3A8A] text-center mb-8">
-            Why Choose Dr. Varna's Skin, Hair & Laser Clinic?
+            Why Choose Varna Skin, Laser & Hair Transplant Centre?
           </h2>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             {data.whyChoose.map((item, index) => (

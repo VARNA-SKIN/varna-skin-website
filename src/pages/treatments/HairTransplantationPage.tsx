@@ -3,7 +3,7 @@ import TreatmentTemplate from "@/components/TreatmentTemplate";
 const HairTransplantationPage = () => {
   const treatmentData = {
     title: "Hair Transplantation",
-    introduction: "Welcome to Dr. Varna's Skin, Hair & Laser Clinic, your premier destination for restoring full, natural hair with advanced hair transplantation. Led by the esteemed Dr. Anusha, our clinic, recognized as a Center of Excellence, specializes in state-of-the-art hair transplant procedures to address hair loss and thinning. With a commitment to cutting-edge technology and personalized care, we offer transformative solutions to help you regain confidence and a vibrant, youthful appearance.",
+    introduction: "Welcome to Varna Skin, Laser & Hair Transplant Centre, your premier destination for restoring full, natural hair with advanced hair transplantation. Led by the esteemed Dr. Anusha, our clinic, recognized as a Center of Excellence, specializes in state-of-the-art hair transplant procedures to address hair loss and thinning. With a commitment to cutting-edge technology and personalized care, we offer transformative solutions to help you regain confidence and a vibrant, youthful appearance.",
     whyChoose: [
       {
         title: "Expertise That Matters",

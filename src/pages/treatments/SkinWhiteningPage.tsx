@@ -3,7 +3,7 @@ import TreatmentTemplate from "@/components/TreatmentTemplate";
 const SkinWhiteningPage = () => {
   const treatmentData = {
     title: "Skin Whitening",
-    introduction: "Welcome to Dr. Varna's Skin, Hair & Laser Clinic, your trusted destination for achieving a luminous, even-toned complexion. Led by the esteemed Dr. Anusha, our clinic specializes in advanced skin brightening treatments to address dullness, uneven skin tone, and hyperpigmentation. With a commitment to cutting-edge technology and personalized care, we offer safe, effective solutions to enhance your natural radiance and boost your confidence.",
+    introduction: "Welcome to Varna Skin, Laser & Hair Transplant Centre, your trusted destination for achieving a luminous, even-toned complexion. Led by the esteemed Dr. Anusha, our clinic specializes in advanced skin brightening treatments to address dullness, uneven skin tone, and hyperpigmentation. With a commitment to cutting-edge technology and personalized care, we offer safe, effective solutions to enhance your natural radiance and boost your confidence.",
     whyChoose: [
       {
         title: "Expertise That Matters",

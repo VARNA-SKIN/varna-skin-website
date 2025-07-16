@@ -3,7 +3,7 @@ import TreatmentTemplate from "@/components/TreatmentTemplate";
 const EarlobeRepairPage = () => {
   const treatmentData = {
     title: "Earlobe Repair",
-    introduction: "Welcome to Dr. Varna's Skin, Hair & Laser Clinic, your trusted destination for restoring the natural beauty and functionality of your earlobes. Led by the esteemed Dr. Anusha, our clinic specializes in advanced earlobe repair procedures to address torn, stretched, or damaged earlobes. With a commitment to cutting-edge techniques and personalized care, we offer transformative solutions for those seeking to regain confidence and wear earrings comfortably again.",
+    introduction: "Welcome to Varna Skin, Laser & Hair Transplant Centre, your trusted destination for restoring the natural beauty and functionality of your earlobes. Led by the esteemed Dr. Anusha, our clinic specializes in advanced earlobe repair procedures to address torn, stretched, or damaged earlobes. With a commitment to cutting-edge techniques and personalized care, we offer transformative solutions for those seeking to regain confidence and wear earrings comfortably again.",
     whyChoose: [
       {
         title: "Expertise That Matters",

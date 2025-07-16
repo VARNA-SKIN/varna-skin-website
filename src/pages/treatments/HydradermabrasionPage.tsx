@@ -3,7 +3,7 @@ import TreatmentTemplate from "@/components/TreatmentTemplate";
 const HydradermabrasionPage = () => {
   const treatmentData = {
     title: "Hydradermabrasion",
-    introduction: "Welcome to Dr. Varna's Skin, Hair & Laser Clinic, your trusted destination for achieving a radiant, hydrated complexion. Led by the esteemed Dr. Anusha, our clinic specializes in advanced hydradermabrasion treatments, a non-invasive procedure to cleanse, exfoliate, and hydrate skin. With a commitment to cutting-edge technology and personalized care, we offer transformative solutions for those seeking to address dullness, dehydration, fine lines, and uneven texture.",
+    introduction: "Welcome to Varna Skin, Laser & Hair Transplant Centre, your trusted destination for achieving a radiant, hydrated complexion. Led by the esteemed Dr. Anusha, our clinic specializes in advanced hydradermabrasion treatments, a non-invasive procedure to cleanse, exfoliate, and hydrate skin. With a commitment to cutting-edge technology and personalized care, we offer transformative solutions for those seeking to address dullness, dehydration, fine lines, and uneven texture.",
     whyChoose: [
       {
         title: "Expertise That Matters",

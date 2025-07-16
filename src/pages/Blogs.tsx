@@ -1,31 +1,35 @@
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Link } from "react-router-dom";
+import blog1 from "../assets/images/blog1.jpeg";
+import blog2 from "../assets/images/blog2.jpeg";
+import blog3 from "../assets/images/blog3.jpeg";
+import blog4 from "../assets/images/blog4.jpg";
 
 const Blogs = () => {
   const blogPosts = [
     {
       title: "Aesthetic Gynecology: Enhancing Feminine Wellness",
       excerpt: "Learn how modern treatments can improve intimate health and confidence with safe, effective procedures.",
-      image: "https://images.unsplash.com/photo-1465146344425-f00d5f5c8f07?w=400&h=250&fit=crop",
+      image: blog1,
       path: "/blogs/aesthetic-gynecology"
     },
     {
       title: "The Latest in Acne Treatment: What's New in 2025",
       excerpt: "Explore the newest advancements in acne treatment, including laser therapy and PRP that are revolutionizing skincare.",
-      image: "https://images.unsplash.com/photo-1649972904349-6e44c42644a7?w=400&h=250&fit=crop",
+      image: blog2,
       path: "/blogs/acne-treatment-2025"
     },
     {
       title: "Laser Hair Removal: Myths vs. Facts",
       excerpt: "Discover the truth about laser hair removal and its benefits, debunking common misconceptions.",
-      image: "https://images.unsplash.com/photo-1500375592092-40eb2168fd21?w=400&h=250&fit=crop",
+      image: blog3,
       path: "/blogs/laser-hair-removal"
     },
     {
       title: "Anti-Aging Treatments: What to Expect",
       excerpt: "A comprehensive guide to the latest anti-aging solutions, from Botox to laser therapy and everything in between.",
-      image: "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=400&h=250&fit=crop",
+      image: blog4,
       path: "/blogs/anti-aging"
     }
   ];

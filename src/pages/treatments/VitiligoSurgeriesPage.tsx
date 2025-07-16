@@ -3,7 +3,7 @@ import TreatmentTemplate from "@/components/TreatmentTemplate";
 const VitiligoSurgeriesPage = () => {
   const treatmentData = {
     title: "Vitiligo Surgeries",
-    introduction: "Welcome to Dr. Varna's Skin, Hair & Laser Clinic, your trusted destination for restoring confidence and even skin tone. Led by the esteemed Dr. Anusha, our clinic specializes in advanced surgical treatments for vitiligo, a condition characterized by loss of skin pigmentation. With a commitment to cutting-edge technology and personalized care, we offer hope and transformative results for those seeking to address vitiligo and reclaim their natural skin tone.",
+    introduction: "Welcome to Varna Skin, Laser & Hair Transplant Centre, your trusted destination for restoring confidence and even skin tone. Led by the esteemed Dr. Anusha, our clinic specializes in advanced surgical treatments for vitiligo, a condition characterized by loss of skin pigmentation. With a commitment to cutting-edge technology and personalized care, we offer hope and transformative results for those seeking to address vitiligo and reclaim their natural skin tone.",
     whyChoose: [
       {
         title: "Expertise That Matters",

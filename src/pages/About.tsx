@@ -58,9 +58,9 @@ const About = () => {
               />
             </div>
             <div className="w-full md:w-1/2">
-              <h3 className="text-2xl font-bold text-black-text mb-4">Dr. Vijaya Lakshmi</h3>
+              <h3 className="text-2xl font-bold text-black-text mb-4">Dr. Vijayalaxmi</h3>
               <p className="text-gray-text leading-relaxed">
-                Aesthetic Gynecologist with a focus on feminine wellness. Dr. Vijaya Lakshmi combines expertise with compassion to provide safe, effective treatments for intimate concerns. She is committed to enhancing women's quality of life through innovative aesthetic gynecology procedures and holistic wellness approaches.
+                Aesthetic Gynecologist with a focus on feminine wellness. Dr. Vijayalaxmi combines expertise with compassion to provide safe, effective treatments for intimate concerns. She is committed to enhancing women's quality of life through innovative aesthetic gynecology procedures and holistic wellness approaches.
               </p>
               <Link to="/about/dr-vijayalakshmi">
                 <Button className="mt-4">Learn More</Button>

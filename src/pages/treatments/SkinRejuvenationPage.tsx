@@ -3,7 +3,7 @@ import TreatmentTemplate from "@/components/TreatmentTemplate";
 const SkinRejuvenationPage = () => {
   const treatmentData = {
     title: "Skin Rejuvenation",
-    introduction: "Welcome to Dr. Varna's Skin, Hair & Laser Clinic, your premier destination for revitalizing your skin's natural radiance. Led by the esteemed Dr. Anusha, our clinic specializes in advanced skin rejuvenation treatments to address dullness, fine lines, uneven texture, and other signs of aging or environmental damage. With a commitment to cutting-edge technology and personalized care, we offer transformative solutions to help you achieve a vibrant, youthful complexion.",
+    introduction: "Welcome to Varna Skin, Laser & Hair Transplant Centre, your premier destination for revitalizing your skin's natural radiance. Led by the esteemed Dr. Anusha, our clinic specializes in advanced skin rejuvenation treatments to address dullness, fine lines, uneven texture, and other signs of aging or environmental damage. With a commitment to cutting-edge technology and personalized care, we offer transformative solutions to help you achieve a vibrant, youthful complexion.",
     whyChoose: [
       {
         title: "Expertise That Matters",

@@ -3,7 +3,7 @@ import TreatmentTemplate from "@/components/TreatmentTemplate";
 const NailSurgeryPage = () => {
   const treatmentData = {
     title: "Nail Surgery",
-    introduction: "Welcome to Dr. Varna's Skin, Hair & Laser Clinic, your trusted destination for expert nail care and restoration. Led by the esteemed Dr. Anusha, our clinic specializes in advanced nail surgery to address conditions such as ingrown toenails, nail infections, and deformities. With a commitment to cutting-edge techniques and personalized care, we offer effective solutions for those seeking relief from nail-related discomfort and restored nail health.",
+    introduction: "Welcome to Varna Skin, Laser & Hair Transplant Centre, your trusted destination for expert nail care and restoration. Led by the esteemed Dr. Anusha, our clinic specializes in advanced nail surgery to address conditions such as ingrown toenails, nail infections, and deformities. With a commitment to cutting-edge techniques and personalized care, we offer effective solutions for those seeking relief from nail-related discomfort and restored nail health.",
     whyChoose: [
       {
         title: "Expertise That Matters",

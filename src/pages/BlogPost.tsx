@@ -2,6 +2,10 @@ import { useParams } from "react-router-dom";
 import { Card, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Link } from "react-router-dom";
+import blog1 from "../assets/images/blog1.jpeg";
+import blog2 from "../assets/images/blog2.jpeg";
+import blog3 from "../assets/images/blog3.jpeg";
+import blog4 from "../assets/images/blog4.jpg";
 
 const BlogPost = () => {
   const { id } = useParams();
@@ -114,7 +118,7 @@ Empower your confidence and well-being! Let our experts guide you through person
 
 
 Disclaimer: Consult with our specialists to determine the best treatment for your needs. Individual results may vary.`,
-      image: "https://images.unsplash.com/photo-1465146344425-f00d5f5c8f07?w=800&h=400&fit=crop"
+      image: blog1
     },
     "acne-treatment-2025": {
       title: "The Latest in Acne Treatment: What's New in 2025",
@@ -174,9 +178,8 @@ Book Your Appointment Today
 At Dr. Varna's Skin, Hair & Laser Clinic, we're excited to offer these cutting-edge acne treatments in 2025. Whether you're dealing with mild breakouts or severe acne, our team is here to help you achieve clear, confident skin. Visit our Book Appointment page to schedule a consultation, or contact us at our Kurnool clinic: 1st Floor, Above Cumex Diagnostics, Palakottalu, Gayatrisestates, Kurnool - 518002.
 Ready to transform your skin? Let us guide you with the latest in acne care, tailored to your unique needs.
 
-Disclaimer: Always consult a healthcare provider before starting any new treatment. Results may vary based on individual factors.
-`,
-      image: "https://images.unsplash.com/photo-1465146344425-f00d5f5c8f07?w=800&h=400&fit=crop"
+Disclaimer: Always consult a healthcare provider before starting any new treatment. Results may vary based on individual factors.`,
+      image: blog2
     },
     "laser-hair-removal": {
       title: "Laser Hair Removal: Myths vs. Facts",
@@ -222,7 +225,7 @@ Take the first step toward hair-free skin! Let our experts guide you through a s
 
 
 Disclaimer: Consult with our dermatologists to determine if laser hair removal is right for you. Individual results may vary.`,
-      image: "https://images.unsplash.com/photo-1500375592092-40eb2168fd21?w=800&h=400&fit=crop"
+      image: blog3
     },
     "anti-aging": {
       title: "Anti-Aging Treatments: What to Expect",
@@ -314,7 +317,7 @@ Ready to turn back the clock on aging? Discover the transformative power of anti
 Embrace your best skin yet! Let our experts guide you through a tailored anti-aging plan designed for you.
 
 Disclaimer: Consult with our dermatologists to determine the best anti-aging treatment for your needs. Individual results may vary.`,
-      image: "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&h=400&fit=crop"
+      image: blog4
     }
   };
 

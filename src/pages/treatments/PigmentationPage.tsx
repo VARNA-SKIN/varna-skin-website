@@ -3,7 +3,7 @@ import TreatmentTemplate from "@/components/TreatmentTemplate";
 const PigmentationPage = () => {
   const treatmentData = {
     title: "Pigmentation Reduction",
-    introduction: "Welcome to Dr. Varna's Skin, Hair & Laser Clinic, your trusted partner in achieving an even, radiant complexion. Led by the esteemed Dr. Anusha, our clinic specializes in advanced pigmentation treatments to address concerns like melasma, sunspots, and post-inflammatory hyperpigmentation. With a commitment to cutting-edge technology and personalized care, we offer transformative solutions to help you regain confidence with clear, uniform skin.",
+    introduction: "Welcome to Varna Skin, Laser & Hair Transplant Centre, your trusted partner in achieving an even, radiant complexion. Led by the esteemed Dr. Anusha, our clinic specializes in advanced pigmentation treatments to address concerns like melasma, sunspots, and post-inflammatory hyperpigmentation. With a commitment to cutting-edge technology and personalized care, we offer transformative solutions to help you regain confidence with clear, uniform skin.",
     whyChoose: [
       {
         title: "Expertise That Matters",

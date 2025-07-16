@@ -3,7 +3,7 @@ import TreatmentTemplate from "@/components/TreatmentTemplate";
 const LaserHairRemovalPage = () => {
   const treatmentData = {
     title: "Laser Hair Removal",
-    introduction: "Welcome to Dr. Varna's Skin, Hair & Laser Clinic, your trusted destination for smooth, hair-free skin. Led by the esteemed Dr. Varna, our clinic specializes in advanced laser hair removal treatments, offering a safe, effective solution for long-lasting hair reduction. With a commitment to cutting-edge technology and personalized care, we help you achieve effortless confidence by eliminating the need for constant shaving or waxing.",
+    introduction: "Welcome to Varna Skin, Laser & Hair Transplant Centre, your trusted destination for smooth, hair-free skin. Led by the esteemed Dr. Anusha, our clinic specializes in advanced laser hair removal treatments, offering a safe, effective solution for long-lasting hair reduction. With a commitment to cutting-edge technology and personalized care, we help you achieve effortless confidence by eliminating the need for constant shaving or waxing.",
     whyChoose: [
       {
         title: "Expertise That Matters",

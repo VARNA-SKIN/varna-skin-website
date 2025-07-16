@@ -3,7 +3,7 @@ import TreatmentTemplate from "@/components/TreatmentTemplate";
 const LaserToningPage = () => {
   const treatmentData = {
     title: "Laser Toning (Hollywood Facial)",
-    introduction: "Welcome to Dr. Varna's Skin, Hair & Laser Clinic, your trusted destination for achieving radiant, flawless skin. Led by the esteemed Dr. Anusha, our clinic specializes in laser toning, popularly known as the Hollywood Facial, a transformative treatment for vibrant, even-toned skin. With a commitment to cutting-edge technology and personalized care, we offer a rejuvenating solution for those seeking to address pigmentation, dullness, and uneven skin texture.",
+    introduction: "Welcome to Varna Skin, Laser & Hair Transplant Centre, your trusted destination for achieving radiant, flawless skin. Led by the esteemed Dr. Anusha, our clinic specializes in laser toning, popularly known as the Hollywood Facial, a transformative treatment for vibrant, even-toned skin. With a commitment to cutting-edge technology and personalized care, we offer a rejuvenating solution for those seeking to address pigmentation, dullness, and uneven skin texture.",
     whyChoose: [
       {
         title: "Expertise That Matters",

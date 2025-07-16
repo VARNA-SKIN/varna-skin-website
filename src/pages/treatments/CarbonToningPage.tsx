@@ -3,7 +3,7 @@ import TreatmentTemplate from "@/components/TreatmentTemplate";
 const CarbonToningPage = () => {
   const treatmentData = {
     title: "Carbon Toning",
-    introduction: "Welcome to Dr. Varna's Skin, Hair & Laser Clinic, your trusted destination for achieving radiant, rejuvenated skin. Led by the esteemed Dr. Anusha, our clinic specializes in advanced carbon toning, also known as the carbon laser peel, a revolutionary treatment for enhancing skin texture and glow. With a commitment to cutting-edge technology and personalized care, we offer transformative results for those seeking to address uneven skin tone, enlarged pores, and dullness.",
+    introduction: "Welcome to Varna Skin, Laser & Hair Transplant Centre, your trusted destination for achieving radiant, rejuvenated skin. Led by the esteemed Dr. Anusha, our clinic specializes in advanced carbon toning, also known as the carbon laser peel, a revolutionary treatment for enhancing skin texture and glow. With a commitment to cutting-edge technology and personalized care, we offer transformative results for those seeking to address uneven skin tone, enlarged pores, and dullness.",
     whyChoose: [
       {
         title: "Expertise That Matters",

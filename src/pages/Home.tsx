@@ -110,13 +110,13 @@ const Home = () => {
                   className="w-32 h-32 rounded-full mx-auto mb-6 shadow-lg object-cover"
                   loading="lazy"
                 />
-                <h3 className="text-2xl font-bold text-black-text mb-2">Dr. Vijaya Lakshmi</h3>
+                <h3 className="text-2xl font-bold text-black-text mb-2">Dr. Vijayalaxmi</h3>
                 <p className="text-sm text-gray-text mb-2">M.B.B.S., D.G.O., FRM</p>
                 <p className="text-accent font-semibold mb-4">
                   Aesthetic Gynecologist – Specializing in Feminine Wellness
                 </p>
                 <p className="text-gray-text mb-6">
-                  Dr. Vijaya Lakshmi provides compassionate care for intimate wellness and rejuvenation.
+                  Dr. Vijayalaxmi provides compassionate care for intimate wellness and rejuvenation.
                 </p>
                 <Link to="/about">
                   <Button variant="outline" className="hover:bg-primary hover:text-white border-primary text-primary transition-all duration-300">

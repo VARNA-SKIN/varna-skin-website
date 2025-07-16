@@ -3,7 +3,7 @@ import TreatmentTemplate from "@/components/TreatmentTemplate";
 const StretchMarks = () => {
   const treatmentData = {
     title: "Stretch Marks",
-    introduction: "Welcome to Dr. Varna's Skin, Hair & Laser Clinic, your trusted destination for achieving smooth, confident skin. Led by the esteemed Dr. Anusha, our clinic specializes in advanced treatments for stretch marks. With a commitment to cutting-edge technology and exceptional patient care, we offer hope and transformative results for those seeking to reduce the appearance of stretch marks and restore skin confidence.",
+    introduction: "Welcome to Varna Skin, Laser & Hair Transplant Centre, your trusted destination for achieving smooth, confident skin. Led by the esteemed Dr. Anusha, our clinic specializes in advanced treatments for stretch marks. With a commitment to cutting-edge technology and exceptional patient care, we offer hope and transformative results for those seeking to reduce the appearance of stretch marks and restore skin confidence.",
     whyChoose: [
       {
         title: "Expertise That Matters",

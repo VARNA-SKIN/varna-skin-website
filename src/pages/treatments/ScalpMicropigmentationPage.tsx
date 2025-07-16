@@ -3,7 +3,7 @@ import TreatmentTemplate from "@/components/TreatmentTemplate";
 const ScalpMicropigmentationPage = () => {
   const treatmentData = {
     title: "Scalp Micropigmentation",
-    introduction: "Welcome to Dr. Varna's Skin, Hair & Laser Clinic, your premier destination for achieving a fuller, natural-looking head of hair without surgery. Led by the esteemed Dr. Anusha, our clinic specializes in scalp micropigmentation (SMP), an advanced, non-invasive technique to create the appearance of thicker hair or a shaved-head look. With a commitment to cutting-edge technology and personalized care, we offer transformative solutions for those seeking to address hair loss, thinning, or scalp scars with confidence.",
+    introduction: "Welcome to Varna Skin, Laser & Hair Transplant Centre, your premier destination for achieving a fuller, natural-looking head of hair without surgery. Led by the esteemed Dr. Anusha, our clinic specializes in scalp micropigmentation (SMP), an advanced, non-invasive technique to create the appearance of thicker hair or a shaved-head look. With a commitment to cutting-edge technology and personalized care, we offer transformative solutions for those seeking to address hair loss, thinning, or scalp scars with confidence.",
     whyChoose: [
       {
         title: "Expertise That Matters",

@@ -3,7 +3,7 @@ import TreatmentTemplate from "@/components/TreatmentTemplate";
 const AcneScarsPage = () => {
   const treatmentData = {
     title: "Acne & Acne Scars ",
-    introduction: "Welcome to Dr. Varna's Skin, Hair & Laser Clinic, your trusted partner in achieving clear, blemish-free skin. Led by the esteemed Dr. Anusha, our clinic offers state-of-the-art treatments for acne and acne scars, helping you regain confidence with a radiant complexion. With a focus on advanced technology and personalized care, we stand as a beacon of hope for those struggling with acne and its lasting effects.",
+    introduction: "Welcome to Varna Skin, Laser & Hair Transplant Centre, your trusted partner in achieving clear, blemish-free skin. Led by the esteemed Dr. Anusha, our clinic offers state-of-the-art treatments for acne and acne scars, helping you regain confidence with a radiant complexion. With a focus on advanced technology and personalized care, we stand as a beacon of hope for those struggling with acne and its lasting effects.",
     whyChoose: [
       {
         title: "Expertise That Matters",

@@ -3,7 +3,7 @@ import TreatmentTemplate from "@/components/TreatmentTemplate";
 const GFCTherapyPage = () => {
   const treatmentData = {
     title: "Growth Factor Concentrate Therapy",
-    introduction: "Welcome to Dr. Varna's Skin, Hair & Laser Clinic, your trusted destination for advanced skin rejuvenation and hair restoration. Led by the esteemed Dr. Anusha, our clinic specializes in Growth Factor Concentrate (GFC) therapy, a cutting-edge treatment harnessing your body's natural growth factors to address hair loss, acne scars, wrinkles, and skin dullness. With a commitment to innovative technology and personalized care, we offer transformative results to help you achieve radiant skin and healthier hair.",
+    introduction: "Welcome to Varna Skin, Laser & Hair Transplant Centre, your trusted destination for advanced skin rejuvenation and hair restoration. Led by the esteemed Dr. Anusha, our clinic specializes in Growth Factor Concentrate (GFC) therapy, a cutting-edge treatment harnessing your body's natural growth factors to address hair loss, acne scars, wrinkles, and skin dullness. With a commitment to innovative technology and personalized care, we offer transformative results to help you achieve radiant skin and healthier hair.",
     whyChoose: [
       {
         title: "Expertise That Matters",
