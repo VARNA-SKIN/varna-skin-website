@@ -22,7 +22,7 @@ const Footer = () => {
               <img 
                 src={logo}
                 alt="Dr. Varna's Skin, Hair & Laser Clinic Logo"
-                className="h-20 w-20 rounded-full bg-white p-1 shadow-md"
+                className="h-24 w-24 rounded-full bg-white shadow-md object-cover"
                 loading="lazy"
               />
               <div className="flex flex-col">

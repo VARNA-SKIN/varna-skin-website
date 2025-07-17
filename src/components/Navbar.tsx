@@ -22,13 +22,13 @@ const Navbar = () => {
   return (
     <nav className="fixed top-0 left-0 right-0 bg-gradient-to-r from-navy-dark via-navy-light to-navy-dark shadow-md z-50 text-white">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex justify-between items-center h-20">
+        <div className="flex justify-between items-center h-22">
           {/* Logo and Brand */}
           <Link to="/" className="flex items-center space-x-4">
             <img 
               src={logo}
-              alt="Dr. Varna's Skin, Hair & Laser Clinic Logo"
-              className="h-16 w-16 rounded-full bg-white p-1 shadow-md"
+              alt="Varna Skin, Laser & Hair Transplant Centre Logo"
+              className="h-20 w-20 rounded-full bg-white shadow-md object-cover"
               loading="eager"
             />
             <div className="flex flex-col">
