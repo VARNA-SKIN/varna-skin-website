@@ -75,7 +75,7 @@ const Contact = () => {
                     </CardTitle>
                   </CardHeader>
                   <CardContent>
-                    <p className="text-gray-700">+91 9876543210</p>
+                    <p className="text-gray-700">+91 82475 34133</p>
                     <p className="text-sm text-gray-500">Available Monday - Saturday, 10:00 AM - 6:00 PM</p>
                   </CardContent>
                 </Card>
@@ -111,14 +111,14 @@ const Contact = () => {
               <div className="mt-8">
                 <div className="rounded-lg shadow-md overflow-hidden">
                   <iframe
-                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3838.8321981927115!2d78.0361622748984!3d15.812799584830117!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bb5dd172f5a3683%3A0x9b252e944f0be54f!2sCumex%20Diagnostics!5e0!3m2!1sen!2sin!4v1748624266761!5m2!1sen!2sin"
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3838.830786424928!2d78.03616177489839!3d15.81287398483007!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bb5ddb24c87041d%3A0xb85017afa89edd3d!2sVarna%20skin%20laser%20and%20hair%20transplant%20centre!5e0!3m2!1sen!2sin!4v1753774743424!5m2!1sen!2sin"
                     width="100%"
                     height="400"
                     style={{ border: 0 }}
                     allowFullScreen
                     loading="lazy"
                     referrerPolicy="no-referrer-when-downgrade"
-                    title="Dr. Varna's Skin, Hair & Laser Clinic Location in Kurnool"
+                    title="Varna Skin, Laser & Hair Transplant Centre Location in Kurnool"
                     className="w-full md:h-[400px] h-[300px]"
                   />
                 </div>

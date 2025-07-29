@@ -3,6 +3,12 @@ import interior1 from '../assets/Gallery/interior1.jpg';
 import interior2 from '../assets/Gallery/interior2.jpg';
 import interior3 from '../assets/Gallery/interior3.jpg';
 import interior4 from '../assets/Gallery/interior4.jpg';
+import varnaskin1 from '../assets/Gallery/varnaskin1.jpg';
+import varnaclinic from '../assets/Gallery/varnaclinic.jpg';
+import varnaskinkurnool from '../assets/Gallery/varnaskinkurnool.jpg';
+import varnaskin from '../assets/Gallery/varnaskin.jpg';
+import varna from '../assets/Gallery/varna.jpg';
+import interior5 from '../assets/Gallery/interior5.jpg';
 import cellinaPR from '../assets/Device images/Cellina PR.png';
 import magicPulse from '../assets/Device images/Magic Pulse.png';
 import polylase from '../assets/Device images/Polylase.png';
@@ -31,7 +37,13 @@ const clinicPhotos = [
   { src: interior1, alt: "Clinic Interior 1" },
   { src: interior2, alt: "Clinic Interior 2" },
   { src: interior3, alt: "Clinic Interior 3" },
-  { src: interior4, alt: "Clinic Interior 4" }
+  { src: interior4, alt: "Clinic Interior 4" },
+  { src: interior5, alt: "Clinic Interior 5" },
+  { src: varnaskin1, alt: "Varna Skin Clinic 1" },
+  { src: varnaclinic, alt: "Varna Clinic Interior" },
+  { src: varnaskinkurnool, alt: "Varna Skin Clinic Kurnool" },
+  { src: varnaskin, alt: "Varna Skin Clinic" },
+  { src: varna, alt: "Varna Clinic" }
 ];
 
 const laserEquipment = [

@@ -46,7 +46,6 @@ import VaginalRejuvenationPage from "./pages/treatments/VaginalRejuvenationPage"
 // Placeholder component for remaining treatments
 import PlaceholderTreatment from "./components/PlaceholderTreatment";
 import { useEffect } from "react";
-import GrandOpeningPopup from "./components/GrandOpeningPopup";
 import DrVijayalakshmi from "./pages/DrVijayalakshmi";
 import DrAnusha from "./pages/DrAnusha";
 
@@ -69,7 +68,6 @@ const App = () => (
       <BrowserRouter>
         <ScrollToTop />
         <div className="min-h-screen flex flex-col font-poppins">
-          <GrandOpeningPopup />
           <Navbar />
           <main className="flex-1">
             <Routes>

@@ -1,5 +1,6 @@
 import { Card, CardContent } from "@/components/ui/card";
 import doctor1 from "../assets/images/doctor1.jpg";
+import drAnusha from "../assets/images/Dr.AnushaNagral.jpg";
 import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
 
@@ -28,10 +29,9 @@ const About = () => {
           <div className="flex flex-col md:flex-row items-center gap-8 mb-16">
             <div className="w-full md:w-1/2">
               <img 
-                src={doctor1}
+                src={drAnusha}
                 alt="Dr. Anusha, Dermatologist at Dr. Varna's Clinic"
-                className="w-full max-w-xs h-64 mx-auto object-cover shadow-lg"
-                style={{ aspectRatio: '400/600' }}
+                className="w-full max-w-md mx-auto object-contain shadow-lg rounded-lg"
                 loading="lazy"
               />
             </div>

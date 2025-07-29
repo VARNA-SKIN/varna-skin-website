@@ -63,7 +63,9 @@ const BookAppointment = () => {
     }));
   };
 
-  const handleSubmit = () => {
+  const handleSubmit = async (e) => {
+    e.preventDefault();
+    
     // Basic validation
     if (
       !formData.name.trim() ||
@@ -114,24 +116,53 @@ const BookAppointment = () => {
       return;
     }
 
-    // WhatsApp logic
-    const message = `Hello! \n\nI would like to book an appointment at Varna's Skin, Laser & Hair Transplant Clinic. Here are my details:\n\n• Full Name: ${formData.name}\n• Email Address: ${formData.email}\n• Contact Number: ${formData.phone}\n• Treatment Interested In: ${formData.treatment}\n• Preferred Date: ${formData.date}\n• Preferred Time: ${formData.time}\n\nPlease let me know if my preferred slot is available, or suggest an alternative. Thank you!`;
-    const encodedMessage = encodeURIComponent(message);
-    const clinicNumber = "919876543210";
-    const whatsappUrl = `https://wa.me/${clinicNumber}?text=${encodedMessage}`;
-    window.open(whatsappUrl, "_blank");
-    toast({
-      title: "Appointment Booking via WhatsApp!",
-      description: "WhatsApp has opened with your appointment details. Please send the message to complete your booking.",
-    });
-    setFormData({
-      name: "",
-      email: "",
-      phone: "",
-      treatment: "",
-      date: "",
-      time: ""
-    });
+    // Google Sheets submission
+    const data = {
+      data: {
+        name: formData.name,
+        email: formData.email,
+        phone: formData.phone,
+        treatment: formData.treatment,
+        date: formData.date,
+        time: formData.time,
+        type: "Appointment Booking"
+      }
+    };
+
+    try {
+      const response = await fetch('https://sheetdb.io/api/v1/nntgcivymc6mo', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(data),
+      });
+      
+      if (response.ok) {
+        toast({ 
+          title: "Appointment request sent!", 
+          description: "We'll contact you soon to confirm your appointment." 
+        });
+        setFormData({
+          name: "",
+          email: "",
+          phone: "",
+          treatment: "",
+          date: "",
+          time: ""
+        });
+      } else {
+        toast({ 
+          title: "Error", 
+          description: "Failed to submit appointment request. Please try again.", 
+          variant: "destructive" 
+        });
+      }
+    } catch (error) {
+      toast({ 
+        title: "Error", 
+        description: "Failed to submit appointment request. Please try again.", 
+        variant: "destructive" 
+      });
+    }
   };
 
   return (
