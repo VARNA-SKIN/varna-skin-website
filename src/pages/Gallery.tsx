@@ -32,9 +32,16 @@ import exofacial1 from '../assets/Before & After/Exofacial Before After/Exofacia
 import exofacial2 from '../assets/Before & After/Exofacial Before After/Exofacial Poster-02.png';
 import exofacial3 from '../assets/Before & After/Exofacial Before After/Exofacial Poster-03.png';
 import exofacial4 from '../assets/Before & After/Exofacial Before After/Exofacial Poster-04.png';
+import inaugurationImage7 from '../assets/Inaguration/image7.jpg';
+import inaugurationImage6 from '../assets/Inaguration/image6.jpg';
+import inaugurationImage5 from '../assets/Inaguration/image5.jpg';
+import inaugurationImage4 from '../assets/Inaguration/image4.jpg';
+import inaugurationImage3 from '../assets/Inaguration/image3.jpg';
+import inaugurationImage2 from '../assets/Inaguration/image2.jpg';
+import inaugurationImage1 from '../assets/Inaguration/image1.jpg';
+import inaugurationImage0 from '../assets/Inaguration/image0.jpg';
 
 const clinicPhotos = [
-  { src: interior1, alt: "Clinic Interior 1" },
   { src: interior2, alt: "Clinic Interior 2" },
   { src: interior3, alt: "Clinic Interior 3" },
   { src: interior4, alt: "Clinic Interior 4" },
@@ -64,15 +71,26 @@ const beforeAfterImages = [
   { src: pigmentation, label: "Pigmentation - Bi Axis" },
   { src: nevusOta, label: "Nevus of Ota - Bi Axis" },
   { src: tattooRemoval1, label: "Tattoo Removal - Bi Axis" },
-  { src: tattooRemoval2, label: "Tattoo Removal 2 - Bi Axis" },
-  { src: tattooRemoval3, label: "Tattoo Removal 3 - Bi Axis" },
+  { src: tattooRemoval2, label: "Tattoo Removal - Bi Axis" },
+  { src: tattooRemoval3, label: "Tattoo Removal - Bi Axis" },
   { src: acneScarsPR, label: "Acne Scars - Cellina PR" },
   { src: subcisionRF, label: "Subcision RF with Nano Fat - Cellina PR" },
-  { src: acneScarsJPG, label: "Acne Scars (JPG) - Cellina PR" },
-  { src: exofacial1, label: "Exofacial Result 1" },
-  { src: exofacial2, label: "Exofacial Result 2" },
-  { src: exofacial3, label: "Exofacial Result 3" },
-  { src: exofacial4, label: "Exofacial Result 4" },
+  { src: acneScarsJPG, label: "Acne Scars  - Cellina PR" },
+  { src: exofacial1, label: "Exofacial Result " },
+  { src: exofacial2, label: "Exofacial Result " },
+  { src: exofacial3, label: "Exofacial Result " },
+  { src: exofacial4, label: "Exofacial Result " },
+];
+
+const inaugurationImages = [
+  { src: inaugurationImage7, alt: "Inauguration Day - Image 7" },
+  { src: inaugurationImage6, alt: "Inauguration Day - Image 6" },
+  { src: inaugurationImage5, alt: "Inauguration Day - Image 5" },
+  { src: inaugurationImage4, alt: "Inauguration Day - Image 4" },
+  { src: inaugurationImage3, alt: "Inauguration Day - Image 3" },
+  { src: inaugurationImage2, alt: "Inauguration Day - Image 2" },
+  { src: inaugurationImage1, alt: "Inauguration Day - Image 1" },
+  { src: inaugurationImage0, alt: "Inauguration Day - Image 0" },
 ];
 
 const Gallery = () => {
@@ -176,6 +194,37 @@ const Gallery = () => {
                 <div className="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-40 transition-opacity duration-300 flex items-center justify-center">
                   <div className="text-white opacity-0 group-hover:opacity-100 transition-opacity duration-300 text-center">
                     <p className="text-lg font-semibold">{image.label}</p>
+                    <p className="text-sm">Click to view</p>
+                  </div>
+                </div>
+                <div className="p-4 bg-white text-gray-700 text-sm text-center">
+                  {image.label}
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Inauguration Day Section */}
+      <section className="py-12 px-4 sm:px-6 lg:px-8 bg-gray-50">
+        <div className="max-w-7xl mx-auto">
+          <h2 className="text-2xl font-bold text-primary mb-8">Inauguration Day</h2>
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+            {inaugurationImages.map((image, index) => (
+              <div
+                key={index}
+                className="relative group cursor-pointer overflow-hidden rounded-lg shadow-md hover:shadow-xl transition-shadow duration-300"
+                onClick={() => openLightbox(image.src)}
+              >
+                <img
+                  src={image.src}
+                  alt={image.alt}
+                  className="w-full h-64 object-cover group-hover:scale-105 transition-transform duration-300"
+                />
+                <div className="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-40 transition-opacity duration-300 flex items-center justify-center">
+                  <div className="text-white opacity-0 group-hover:opacity-100 transition-opacity duration-300 text-center">
+                    <p className="text-lg font-semibold">Inauguration Day</p>
                     <p className="text-sm">Click to view</p>
                   </div>
                 </div>
