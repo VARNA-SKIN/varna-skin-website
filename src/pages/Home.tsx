@@ -3,6 +3,7 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import CenterOfExcellence from "@/components/CenterOfExcellence";
 import doctor1 from "../assets/images/doctor1.jpg";
+import drAnusha from "../assets/Doctor/Dr.Anusha.png";
 import herobg from "../assets/images/herobackground.jpg";
 import laserToningImg from "../assets/images/laser toning.jpg";
 import pigmentationImg from "../assets/images/pigmentation.jpg";
@@ -60,9 +61,26 @@ const Home = () => {
           <p className="text-xl md:text-2xl text-accent mb-4 animate-fade-in font-semibold">
             Top Rated Skin, Hair, Laser & Aesthetic Gynecology Centre
           </p>
-          <p className="text-lg text-gray-text mb-8 animate-fade-in">
+          <p className="text-lg text-gray-text mb-6 animate-fade-in">
             Expert Dermatology and Aesthetic Gynecology Care
           </p>
+          <div className="mb-6 animate-fade-in">
+            <p className="text-sm font-semibold text-primary mb-2">Visit Us</p>
+            <a 
+              href="https://maps.app.goo.gl/ueCphWNeXfhRB2cL7"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="block text-sm text-gray-700 mb-2 hover:text-primary transition-colors duration-300"
+            >
+              📍 1st floor, Plot no 83, Palakottalu, Gayathree Estates, Deva Nagar, Kurnool, Andhra Pradesh 518002
+            </a>
+            <a 
+              href="tel:+918247534133"
+              className="block text-sm text-gray-700 hover:text-primary transition-colors duration-300"
+            >
+              📞 Phone: +91 82475 34133
+            </a>
+          </div>
           <Link to="/book-appointment">
             <Button className="bg-primary hover:brightness-90 text-white font-semibold px-8 py-3 text-lg animate-fade-in transition-all duration-300 hover:scale-105">
               Book Appointment
@@ -81,9 +99,9 @@ const Home = () => {
             <Card className="hover:shadow-lg transition-shadow duration-300 bg-white">
               <CardContent className="p-8 text-center">
                 <img 
-                  src={doctor1}
+                  src={drAnusha}
                   alt="Dr. Anusha, Dermatologist"
-                  className="w-32 h-32 rounded-full mx-auto mb-6 shadow-lg object-cover"
+                  className="w-32 h-32 rounded-full mx-auto mb-6 shadow-lg object-contain bg-gray-100"
                   loading="lazy"
                 />
                 <h3 className="text-2xl font-bold text-black-text mb-2">Dr. Anusha Nagral Reddy</h3>
