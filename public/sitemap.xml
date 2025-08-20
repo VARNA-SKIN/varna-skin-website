@@ -1,31 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  
   <url>
-    <loc>https://www.varnaskin.com/</loc>
+    <loc>https://varnaskin.com/</loc>
     <priority>1.0</priority>
   </url>
+
   <url>
-    <loc>https://www.varnaskin.com/about</loc>
+    <loc>https://varnaskin.com/about</loc>
     <priority>0.8</priority>
   </url>
+
   <url>
-    <loc>https://www.varnaskin.com/specialities</loc>
+    <loc>https://varnaskin.com/specialities</loc>
     <priority>0.8</priority>
   </url>
+
   <url>
-    <loc>https://www.varnaskin.com/blogs</loc>
+    <loc>https://varnaskin.com/blogs</loc>
     <priority>0.7</priority>
   </url>
+
   <url>
-    <loc>https://www.varnaskin.com/gallery</loc>
+    <loc>https://varnaskin.com/gallery</loc>
     <priority>0.7</priority>
   </url>
+
   <url>
-    <loc>https://www.varnaskin.com/contact</loc>
+    <loc>https://varnaskin.com/contact</loc>
     <priority>0.7</priority>
   </url>
+
   <url>
-    <loc>https://www.varnaskin.com/book-appointment</loc>
+    <loc>https://varnaskin.com/book-appointment</loc>
     <priority>0.7</priority>
   </url>
-</urlset> 
+
+</urlset>
