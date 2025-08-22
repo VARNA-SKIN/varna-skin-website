@@ -105,7 +105,7 @@ const Home = () => {
                   loading="lazy"
                 />
                 <h3 className="text-2xl font-bold text-black-text mb-2">Dr. Anusha Nagral Reddy</h3>
-                <p className="text-sm text-gray-text mb-2">M.B.B.S., M.D. (DVL),FAM</p>
+                <p className="text-sm text-gray-text mb-2">M.B.B.S., M.D. (DVL),FAMD</p>
                 <p className="text-accent font-semibold mb-4">
                   Dermatologist – Specializing in Skin, Hair & Laser Treatments
                 </p>
