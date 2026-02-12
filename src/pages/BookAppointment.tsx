@@ -1,18 +1,57 @@
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import { toast } from "@/hooks/use-toast";
+import { 
+  getDoctors,
+  getAvailableSlots,
+  checkAvailability, 
+  createAppointment,
+  type Doctor 
+} from "@/services/clinicApi";
 
 const BookAppointment = () => {
   const [formData, setFormData] = useState({
     name: "",
     email: "",
     phone: "",
+    gender: "",
     treatment: "",
     date: "",
-    time: ""
+    time: "",
+    doctor_id: ""
   });
+  
+  const [availableSlots, setAvailableSlots] = useState<string[]>([]);
+  const [isLoading, setIsLoading] = useState(false);
+  const [isLoadingSlots, setIsLoadingSlots] = useState(false);
+  const [isLoadingDoctors, setIsLoadingDoctors] = useState(false);
+  const [doctors, setDoctors] = useState<Doctor[]>([]);
+  
+  const clinic_id = "varna-skin";
+  
+  // Fetch doctors on component mount
+  useEffect(() => {
+    const fetchDoctors = async () => {
+      setIsLoadingDoctors(true);
+      try {
+        const doctorsList = await getDoctors(clinic_id);
+        setDoctors(doctorsList);
+      } catch (error) {
+        console.error("Error fetching doctors:", error);
+        toast({
+          title: "Error loading doctors",
+          description: "Failed to load doctors. Please refresh the page.",
+          variant: "destructive",
+        });
+      } finally {
+        setIsLoadingDoctors(false);
+      }
+    };
+    
+    fetchDoctors();
+  }, []);
 
   const treatments = [
     "Acne & Acne Scars Treatment",
@@ -43,10 +82,73 @@ const BookAppointment = () => {
     "Feminine Wellness"
   ];
 
-  const timeSlots = [
-    "9:00 AM", "10:00 AM", "11:00 AM", "12:00 PM",
-    "1:00 PM", "2:00 PM", "3:00 PM", "4:00 PM", "5:00 PM"
-  ];
+  // Helper function to convert 12-hour time to minutes for comparison
+  const timeToMinutes = (time12h: string): number => {
+    const [timePart, period] = time12h.split(" ");
+    const [hours, minutes] = timePart.split(":").map(Number);
+    let hour24 = hours;
+    
+    if (period === "PM" && hour24 !== 12) {
+      hour24 += 12;
+    } else if (period === "AM" && hour24 === 12) {
+      hour24 = 0;
+    }
+    
+    return hour24 * 60 + minutes;
+  };
+
+  // Filter slots based on current time if date is today
+  const filterSlotsByCurrentTime = (slots: string[], selectedDate: string): string[] => {
+    const today = new Date();
+    const selected = new Date(selectedDate + "T00:00:00");
+    
+    // If selected date is today, filter out past slots
+    if (
+      today.getFullYear() === selected.getFullYear() &&
+      today.getMonth() === selected.getMonth() &&
+      today.getDate() === selected.getDate()
+    ) {
+      const now = new Date();
+      const currentMinutes = now.getHours() * 60 + now.getMinutes();
+      
+      // Filter slots that are after current time (with 30 min buffer)
+      return slots.filter(slot => {
+        const slotMinutes = timeToMinutes(slot);
+        return slotMinutes > currentMinutes + 30; // 30 min buffer to allow booking
+      });
+    }
+    
+    // If selected date is in the future, return all slots
+    return slots;
+  };
+
+  // Fetch available slots when date or doctor changes (from backend)
+  useEffect(() => {
+    const fetchSlots = async () => {
+      if (formData.date && formData.doctor_id) {
+        setIsLoadingSlots(true);
+        try {
+          const slots = await getAvailableSlots(formData.doctor_id, formData.date, clinic_id);
+          // Filter slots based on current time if date is today
+          const filteredSlots = filterSlotsByCurrentTime(slots, formData.date);
+          setAvailableSlots(filteredSlots);
+          // Clear selected time if it's no longer available
+          if (formData.time && !filteredSlots.includes(formData.time)) {
+            setFormData(prev => ({ ...prev, time: "" }));
+          }
+        } catch (error) {
+          console.error("Error fetching slots:", error);
+          setAvailableSlots([]);
+        } finally {
+          setIsLoadingSlots(false);
+        }
+      } else {
+        setAvailableSlots([]);
+      }
+    };
+    
+    fetchSlots();
+  }, [formData.date, formData.doctor_id]);
 
   const handleInputChange = (e: React.ChangeEvent<HTMLInputElement>) => {
     const { name, value } = e.target;
@@ -63,7 +165,7 @@ const BookAppointment = () => {
     }));
   };
 
-  const handleSubmit = async (e) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     
     // Basic validation
@@ -71,13 +173,15 @@ const BookAppointment = () => {
       !formData.name.trim() ||
       !formData.email.trim() ||
       !formData.phone.trim() ||
+      !formData.gender.trim() ||
       !formData.treatment.trim() ||
       !formData.date.trim() ||
-      !formData.time.trim()
+      !formData.time.trim() ||
+      !formData.doctor_id.trim()
     ) {
       toast({
         title: "Please fill all required fields.",
-        description: "All fields are mandatory to book an appointment.",
+        description: "All fields including doctor selection are mandatory.",
         variant: "destructive",
       });
       return;
@@ -105,63 +209,111 @@ const BookAppointment = () => {
       return;
     }
 
-    // Phone format validation (10-15 digits, optional +)
+    // Phone format validation (must include country code)
     const phoneRegex = /^\+?\d{10,15}$/;
     if (!phoneRegex.test(formData.phone)) {
       toast({
         title: "Invalid phone number.",
-        description: "Please enter a valid phone number.",
+        description: "Please enter a valid phone number with country code (e.g., +91 1234567890).",
         variant: "destructive",
       });
       return;
     }
 
-    // Google Sheets submission
-    const data = {
-      data: {
-        name: formData.name,
-        email: formData.email,
-        phone: formData.phone,
+    // Ensure phone has country code
+    const phoneWithCountryCode = formData.phone.startsWith("+") 
+      ? formData.phone 
+      : `+91${formData.phone.replace(/\D/g, "")}`;
+
+    setIsLoading(true);
+
+    try {
+      // Step 1: Check availability
+      const availability = await checkAvailability(
+        formData.doctor_id,
+        formData.date,
+        formData.time,
+        clinic_id
+      );
+
+      if (!availability.available) {
+        toast({
+          title: "Slot not available",
+          description: "This time slot is no longer available. Please select another time.",
+          variant: "destructive",
+        });
+        setIsLoading(false);
+        return;
+      }
+
+      // Step 2: Create appointment in clinic app
+      const appointmentData = {
+        clinic_id,
+        doctor_id: formData.doctor_id,
+        name: formData.name.trim(),
+        email: formData.email.trim(),
+        phone: phoneWithCountryCode,
+        gender: formData.gender,
         treatment: formData.treatment,
         date: formData.date,
         time: formData.time,
-        type: "Appointment Booking"
-      }
-    };
+      };
 
-    try {
-      const response = await fetch('https://sheetdb.io/api/v1/nntgcivymc6mo', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify(data),
-      });
-      
-      if (response.ok) {
+      const appointmentResponse = await createAppointment(appointmentData);
+
+      if (appointmentResponse.success && appointmentResponse.appointment_id) {
+        // Step 3: Also save to Google Sheets as backup
+        try {
+          await fetch('https://sheetdb.io/api/v1/nntgcivymc6mo', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({
+              data: {
+                name: formData.name,
+                email: formData.email,
+                phone: phoneWithCountryCode,
+                treatment: formData.treatment,
+                date: formData.date,
+                time: formData.time,
+                appointment_id: appointmentResponse.appointment_id,
+                type: "Appointment Booking"
+              }
+            }),
+          });
+        } catch (sheetsError) {
+          // Log but don't fail - appointment is already created
+          console.error("Failed to save to Google Sheets:", sheetsError);
+        }
+
         toast({ 
-          title: "Appointment request sent!", 
-          description: "We'll contact you soon to confirm your appointment." 
+          title: "Appointment booked successfully!", 
+          description: `Your appointment ID is: ${appointmentResponse.appointment_id}. We'll contact you soon to confirm.` 
         });
+
+        // Reset form
         setFormData({
           name: "",
           email: "",
           phone: "",
+          gender: "",
           treatment: "",
           date: "",
-          time: ""
+          time: "",
+          doctor_id: ""
         });
+        setAvailableSlots([]);
       } else {
-        toast({ 
-          title: "Error", 
-          description: "Failed to submit appointment request. Please try again.", 
-          variant: "destructive" 
-        });
+        throw new Error(appointmentResponse.message || "Failed to create appointment");
       }
     } catch (error) {
+      console.error("Booking error:", error);
       toast({ 
         title: "Error", 
-        description: "Failed to submit appointment request. Please try again.", 
+        description: error instanceof Error ? error.message : "Failed to book appointment. Please try again.", 
         variant: "destructive" 
       });
+    } finally {
+      setIsLoading(false);
     }
   };
 
@@ -236,9 +388,66 @@ const BookAppointment = () => {
 
               <div>
                 <label className="block text-sm font-medium text-gray-700 mb-2">
+                  Gender *
+                </label>
+                <Select 
+                  value={formData.gender}
+                  onValueChange={(value) => handleSelectChange("gender", value)}
+                >
+                  <SelectTrigger className="w-full">
+                    <SelectValue placeholder="Select gender" />
+                  </SelectTrigger>
+                  <SelectContent>
+                    <SelectItem value="Male">Male</SelectItem>
+                    <SelectItem value="Female">Female</SelectItem>
+                    <SelectItem value="Other">Other</SelectItem>
+                  </SelectContent>
+                </Select>
+              </div>
+
+              <div>
+                <label className="block text-sm font-medium text-gray-700 mb-2">
+                  Doctor *
+                  {isLoadingDoctors && (
+                    <span className="ml-2 text-xs text-gray-500">(Loading...)</span>
+                  )}
+                </label>
+                <Select 
+                  value={formData.doctor_id}
+                  onValueChange={(value) => handleSelectChange("doctor_id", value)}
+                  disabled={isLoadingDoctors}
+                >
+                  <SelectTrigger className="w-full">
+                    <SelectValue placeholder={
+                      isLoadingDoctors 
+                        ? "Loading doctors..." 
+                        : doctors.length === 0 
+                        ? "No doctors available" 
+                        : "Select a doctor"
+                    } />
+                  </SelectTrigger>
+                  <SelectContent>
+                    {doctors.map((doctor) => (
+                      <SelectItem key={doctor.id} value={doctor.id}>
+                        {doctor.first_name} {doctor.last_name} 
+                        {doctor.specialization && ` - ${doctor.specialization}`}
+                      </SelectItem>
+                    ))}
+                  </SelectContent>
+                </Select>
+                {doctors.length === 0 && !isLoadingDoctors && (
+                  <p className="mt-1 text-xs text-gray-500">No doctors found for this clinic</p>
+                )}
+              </div>
+
+              <div>
+                <label className="block text-sm font-medium text-gray-700 mb-2">
                   Treatment *
                 </label>
-                <Select onValueChange={(value) => handleSelectChange("treatment", value)}>
+                <Select 
+                  value={formData.treatment}
+                  onValueChange={(value) => handleSelectChange("treatment", value)}
+                >
                   <SelectTrigger className="w-full">
                     <SelectValue placeholder="Select a treatment" />
                   </SelectTrigger>
@@ -271,26 +480,50 @@ const BookAppointment = () => {
                   <label className="block text-sm font-medium text-gray-700 mb-2">
                     Preferred Time *
                   </label>
-                  <Select onValueChange={(value) => handleSelectChange("time", value)}>
+                  <Select 
+                    value={formData.time}
+                    onValueChange={(value) => handleSelectChange("time", value)}
+                    disabled={!formData.date || !formData.doctor_id}
+                  >
                     <SelectTrigger className="w-full">
-                      <SelectValue placeholder="Select time" />
+                      <SelectValue placeholder={
+                        !formData.date || !formData.doctor_id 
+                          ? "Select date and doctor first" 
+                          : isLoadingSlots
+                          ? "Loading slots..."
+                          : "Select time"
+                      } />
                     </SelectTrigger>
                     <SelectContent>
-                      {timeSlots.map((time) => (
-                        <SelectItem key={time} value={time}>
-                          {time}
-                        </SelectItem>
-                      ))}
+                      {isLoadingSlots ? (
+                        <div className="px-2 py-1.5 text-sm text-gray-500 text-center">
+                          Loading available slots...
+                        </div>
+                      ) : availableSlots.length > 0 ? (
+                        availableSlots.map((time) => (
+                          <SelectItem key={time} value={time}>
+                            {time}
+                          </SelectItem>
+                        ))
+                      ) : (
+                        <div className="px-2 py-1.5 text-sm text-gray-500 text-center">
+                          No slots available
+                        </div>
+                      )}
                     </SelectContent>
                   </Select>
+                  {formData.date && formData.doctor_id && availableSlots.length === 0 && (
+                    <p className="mt-1 text-xs text-gray-500">No slots available for this date</p>
+                  )}
                 </div>
               </div>
 
               <Button 
                 onClick={handleSubmit}
-                className="w-full bg-accent hover:bg-accent/90 text-white font-semibold py-3 text-lg"
+                disabled={isLoading}
+                className="w-full bg-accent hover:bg-accent/90 text-white font-semibold py-3 text-lg disabled:opacity-50 disabled:cursor-not-allowed"
               >
-                Book Appointment
+                {isLoading ? "Booking Appointment..." : "Book Appointment"}
               </Button>
 
               <div className="text-center text-sm text-gray-600">
