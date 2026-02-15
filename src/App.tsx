@@ -13,6 +13,8 @@ import BlogPost from "./pages/BlogPost";
 import Gallery from "./pages/Gallery";
 import Contact from "./pages/Contact";
 import BookAppointment from "./pages/BookAppointment";
+import PrivacyPolicy from "./pages/PrivacyPolicy";
+import TermsAndConditions from "./pages/TermsAndConditions";
 import NotFound from "./pages/NotFound";
 
 // Treatment Pages
@@ -81,6 +83,8 @@ const App = () => (
               <Route path="/gallery" element={<Gallery />} />
               <Route path="/contact" element={<Contact />} />
               <Route path="/book-appointment" element={<BookAppointment />} />
+              <Route path="/privacy-policy" element={<PrivacyPolicy />} />
+              <Route path="/terms-and-conditions" element={<TermsAndConditions />} />
               
               {/* Treatment Routes */}
               <Route path="/treatments/acne-scars" element={<AcneScarsPage />} />

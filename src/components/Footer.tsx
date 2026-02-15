@@ -85,8 +85,19 @@ const Footer = () => {
         </div>
 
         <div className="border-t border-gray-600 mt-8 pt-6 text-center text-gray-300">
+          <p className="mb-2">
+            <Link to="/privacy-policy" className="text-gray-300 hover:text-accent underline mr-4">
+              Privacy Policy
+            </Link>
+            <span className="text-gray-500">|</span>
+            <Link to="/terms-and-conditions" className="text-gray-300 hover:text-accent underline ml-4">
+              Terms & Conditions
+            </Link>
+          </p>
           <p>&copy; 2025  Varna's Skin, Hair & Laser Clinic. All rights reserved.</p>
-          <p className="mt-2">Developed by <a href="https://www.techvitta.in/" target="_blank" rel="noopener noreferrer" className="text-accent hover:underline font-semibold">TechVitta Innovations Pvt Ltd. Hyderabad.</a></p>
+          <p className="mt-2">
+            Developed by <a href="https://www.techvitta.in/" target="_blank" rel="noopener noreferrer" className="text-accent hover:underline font-semibold">TechVitta Innovations Pvt Ltd. Hyderabad.</a>
+          </p>
         </div>
       </div>
     </footer>
